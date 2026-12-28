@@ -1,0 +1,179 @@
+{
+  "experiment": "Test 1: Pure 2-State 3D Vertical Via & True 3D Wire Crossover",
+  "verdict_via": "PASS",
+  "verdict_crossover": "PASS",
+  "via_tests": [
+    {
+      "test": "via_up",
+      "direction": "z=0->z=1",
+      "input_bit": 0,
+      "trials_passed": 4,
+      "trials_total": 4,
+      "bit_errors": 0,
+      "arrival_tick_min": null,
+      "arrival_tick_max": null,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0,
+      "n_maj_sinks": 11
+    },
+    {
+      "test": "via_up",
+      "direction": "z=0->z=1",
+      "input_bit": 1,
+      "trials_passed": 4,
+      "trials_total": 4,
+      "bit_errors": 0,
+      "arrival_tick_min": 141,
+      "arrival_tick_max": 144,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0,
+      "n_maj_sinks": 11
+    },
+    {
+      "test": "via_down",
+      "direction": "z=1->z=0",
+      "input_bit": 0,
+      "trials_passed": 4,
+      "trials_total": 4,
+      "bit_errors": 0,
+      "arrival_tick_min": null,
+      "arrival_tick_max": null,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0,
+      "n_maj_sinks": 11
+    },
+    {
+      "test": "via_down",
+      "direction": "z=1->z=0",
+      "input_bit": 1,
+      "trials_passed": 4,
+      "trials_total": 4,
+      "bit_errors": 0,
+      "arrival_tick_min": 141,
+      "arrival_tick_max": 144,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0,
+      "n_maj_sinks": 11
+    }
+  ],
+  "crossover_truth_table": [
+    {
+      "A_in": 0,
+      "B_in": 0,
+      "A_out_expected": 0,
+      "B_out_expected": 0,
+      "trials_passed": 16,
+      "trials_total": 16,
+      "bit_errors": 0,
+      "t_arr_A_min": null,
+      "t_arr_A_max": null,
+      "t_arr_B_min": null,
+      "t_arr_B_max": null,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0
+    },
+    {
+      "A_in": 0,
+      "B_in": 1,
+      "A_out_expected": 0,
+      "B_out_expected": 1,
+      "trials_passed": 16,
+      "trials_total": 16,
+      "bit_errors": 0,
+      "t_arr_A_min": null,
+      "t_arr_A_max": null,
+      "t_arr_B_min": 532,
+      "t_arr_B_max": 535,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0
+    },
+    {
+      "A_in": 1,
+      "B_in": 0,
+      "A_out_expected": 1,
+      "B_out_expected": 0,
+      "trials_passed": 16,
+      "trials_total": 16,
+      "bit_errors": 0,
+      "t_arr_A_min": 191,
+      "t_arr_A_max": 194,
+      "t_arr_B_min": null,
+      "t_arr_B_max": null,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0
+    },
+    {
+      "A_in": 1,
+      "B_in": 1,
+      "A_out_expected": 1,
+      "B_out_expected": 1,
+      "trials_passed": 16,
+      "trials_total": 16,
+      "bit_errors": 0,
+      "t_arr_A_min": 191,
+      "t_arr_A_max": 194,
+      "t_arr_B_min": 532,
+      "t_arr_B_max": 535,
+      "max_bp": 0.0,
+      "bystander_z2_leak_bits": 0,
+      "min_bulk_d3_lock": 1.0
+    }
+  ],
+  "paper5_comparison": {
+    "paper5_2d_and_3nor": {
+      "footprint_2d": "16x16",
+      "hexes_total": 256,
+      "active_hexes": 51,
+      "occupied_d2_hexes": 197,
+      "latency_ticks": 2000,
+      "source": "Audited Paper 5 Phase 13 Exp 3 (3-NOR AND)"
+    },
+    "paper5_2d_xor_5nor_bound": {
+      "footprint_2d": ">=20x20",
+      "hexes_total_min": 400,
+      "occupied_d2_hexes_est": 340,
+      "source": "Audited Paper 5 Phase 13 Exp 3 footprint bound (5-NOR XOR)"
+    },
+    "paper5_2d_planar_crossover_3xor_15nor_proj": {
+      "footprint_2d": ">=32x32",
+      "hexes_total_min": 1024,
+      "latency_ticks_est": 6000,
+      "source": "Planar 3-XOR (15-NOR) crossover lower bound from Paper 5 Phase 13"
+    },
+    "phase1_3d_crossover": {
+      "footprint_2d": "8x8",
+      "volume_3d": "8x8x3",
+      "hexes_2d_floor": 64,
+      "hexes_active_2floors": 128,
+      "hexes_total_with_bystander_z2": 192,
+      "active_hexes": 16,
+      "occupied_d2_floor0": 55,
+      "occupied_d2_floor1": 38,
+      "maj_sponge_sinks": 29,
+      "vertical_vias": 2,
+      "locality": {
+        "n_links": 4,
+        "n_horiz_links": 2,
+        "n_z_via_links": 2,
+        "n_w_via_links": 0,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "max_dw": 0,
+        "strictly_local": true
+      },
+      "latency_A_ticks_max": 194,
+      "latency_B_ticks_max": 535,
+      "sim_window_ticks": 1100,
+      "truth_table_passed": "4/4 (64/64 OA phases)",
+      "bit_errors": 0,
+      "bystander_z2_leak_bits": 0
+    }
+  }
+}

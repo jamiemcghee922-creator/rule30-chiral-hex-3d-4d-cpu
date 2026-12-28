@@ -1,0 +1,90 @@
+{
+  "milestone": "M1_Programmable_2Bit_3D_ALU_ACC",
+  "lattice": [
+    22,
+    18,
+    3
+  ],
+  "W": 4,
+  "H_total": 1188,
+  "active_hexes": 234,
+  "z2_bystander_hexes": 396,
+  "sponge_hexes": 558,
+  "compiled_gate_table_sha256": "f29e8e4cb2901ea6fa2b38a927e0cf4efa9011a8f73df9f77f9ae3996a7f4ba2",
+  "locality": {
+    "n_gates": 1248,
+    "n_links": 3676,
+    "n_horiz_links": 3270,
+    "n_z_via_links": 406,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 6,
+    "perimeter_ports": 6,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        11,
+        17,
+        0
+      ],
+      [
+        21,
+        6,
+        1
+      ],
+      [
+        0,
+        17,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "clk_hops": {
+    "PHI1": [
+      5,
+      7
+    ],
+    "ENM": [
+      5,
+      14
+    ],
+    "PHI2": [
+      15,
+      7
+    ],
+    "ENS": [
+      16,
+      2
+    ]
+  },
+  "ticks_per_cycle": 320,
+  "total_ticks": 6450,
+  "n_cycles": 20,
+  "unique_pairs_tested": 16,
+  "errors": 0,
+  "max_z2_leak": 0,
+  "max_sponge_leak": 0,
+  "cbar_drift": 0,
+  "verdict": "PASS"
+}

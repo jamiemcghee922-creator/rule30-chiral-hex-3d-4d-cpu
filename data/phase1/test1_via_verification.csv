@@ -1,0 +1,5 @@
+test,direction,input_bit,trials_passed,trials_total,bit_errors,arrival_tick_min,arrival_tick_max,max_bp,bystander_z2_leak_bits,min_bulk_d3_lock,n_maj_sinks
+via_up,z=0->z=1,0,4,4,0,,,0.0,0,1.0,11
+via_up,z=0->z=1,1,4,4,0,141,144,0.0,0,1.0,11
+via_down,z=1->z=0,0,4,4,0,,,0.0,0,1.0,11
+via_down,z=1->z=0,1,4,4,0,141,144,0.0,0,1.0,11

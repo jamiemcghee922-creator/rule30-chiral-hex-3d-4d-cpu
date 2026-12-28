@@ -1,0 +1,401 @@
+{
+  "milestone": "M3_causal_ablation_suite",
+  "verdict": "PASS",
+  "program_tested": "Program A [INC, INC, INV, NOP]",
+  "n_ablations_passed": 4,
+  "n_ablations_total": 4,
+  "ablations": {
+    "cut_clock_ring": {
+      "description": "Sever autonomous hexagonal clock ring loop at p_OR0",
+      "verdict": "PASS",
+      "causal_effect_verified": true,
+      "effect_summary": "CPU frozen after cycle 1 (PC stuck at 00, ACC stuck at 00)",
+      "n_cycles": 8,
+      "total_ticks": 3222,
+      "cycle_errors_vs_intact": 8,
+      "obs_PC_seq": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00"
+      ],
+      "exp_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "obs_OP_seq": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01"
+      ],
+      "exp_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "obs_ACC_seq": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00"
+      ],
+      "exp_ACC_seq": [
+        "01",
+        "10",
+        "01",
+        "01",
+        "10",
+        "11",
+        "00",
+        "00"
+      ],
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "locality": {
+        "n_gates": 7158,
+        "n_links": 20906,
+        "n_horiz_links": 18186,
+        "n_z_via_links": 2720,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            22,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "gate_table_sha256": "1005c785193f03df7483c07cc2f0d16584830bd3ee77ff45169f251fb5da7768"
+    },
+    "cut_pc_to_rom": {
+      "description": "Disconnect 2-bit PC address bus (PC0 & PC1) into 2-to-4 ROM Address Decoder",
+      "verdict": "PASS",
+      "causal_effect_verified": true,
+      "effect_summary": "PC still counts 01..00, but ROM locked to slot 0 (4/8 OP mismatches, ACC diverges)",
+      "n_cycles": 8,
+      "total_ticks": 3222,
+      "cycle_errors_vs_intact": 6,
+      "obs_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "exp_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "obs_OP_seq": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01"
+      ],
+      "exp_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "obs_ACC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "exp_ACC_seq": [
+        "01",
+        "10",
+        "01",
+        "01",
+        "10",
+        "11",
+        "00",
+        "00"
+      ],
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "locality": {
+        "n_gates": 7158,
+        "n_links": 20906,
+        "n_horiz_links": 18198,
+        "n_z_via_links": 2708,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            22,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "gate_table_sha256": "fd97b5806fbd8ee7e2f13d0ae6af64db912b160959a577b9bb8727c598948812"
+    },
+    "cut_rom_to_alu": {
+      "description": "Disconnect 2-bit decoded opcode bus (OP0 & OP1) from 4-to-1 ROM Mux into 2-Bit ALU",
+      "verdict": "PASS",
+      "causal_effect_verified": true,
+      "effect_summary": "PC & ROM intact, but ALU ignores OP0 & OP1 (ACC=['00', '00', '00', '00', '00', '00', '00', '00'], expected=['01', '10', '01', '01', '10', '11', '00', '00'])",
+      "n_cycles": 8,
+      "total_ticks": 3222,
+      "cycle_errors_vs_intact": 6,
+      "obs_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "exp_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "obs_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "exp_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "obs_ACC_seq": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00"
+      ],
+      "exp_ACC_seq": [
+        "01",
+        "10",
+        "01",
+        "01",
+        "10",
+        "11",
+        "00",
+        "00"
+      ],
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "locality": {
+        "n_gates": 6894,
+        "n_links": 20114,
+        "n_horiz_links": 17478,
+        "n_z_via_links": 2636,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            22,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "gate_table_sha256": "27bd585d2e7983a08d09f39dc74fcbeb603a1f5913ce12195d1d2e1991c31d07"
+    },
+    "cut_acc1_up_via": {
+      "description": "Sever ACC bit-1 Master UP vertical z-via (M0 -> M1)",
+      "verdict": "PASS",
+      "causal_effect_verified": true,
+      "effect_summary": "PC & ROM intact, A1 latch/carry broken (A1 obs=00000000 vs exp=01001100)",
+      "n_cycles": 8,
+      "total_ticks": 3222,
+      "cycle_errors_vs_intact": 3,
+      "obs_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "exp_PC_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "obs_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "exp_OP_seq": [
+        "01",
+        "10",
+        "00",
+        "01",
+        "01",
+        "10",
+        "00",
+        "01"
+      ],
+      "obs_ACC_seq": [
+        "01",
+        "00",
+        "01",
+        "01",
+        "00",
+        "01",
+        "00",
+        "00"
+      ],
+      "exp_ACC_seq": [
+        "01",
+        "10",
+        "01",
+        "01",
+        "10",
+        "11",
+        "00",
+        "00"
+      ],
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "locality": {
+        "n_gates": 7158,
+        "n_links": 20906,
+        "n_horiz_links": 18199,
+        "n_z_via_links": 2707,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            22,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "gate_table_sha256": "a00d40cb44ada3503256cd97837c65a3333093492249d20fbef25cc663520e1c"
+    }
+  }
+}

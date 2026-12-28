@@ -1,0 +1,6 @@
+primitive,bounding_box,floors_used,truth_table,bit_errors,T_ticks,max_link_dist,max_dz,max_bp,bystander_leak_bits,verdict
+3D_NOT,6x6x3,z=0 (z=2 bystander),2/2,0,260,1,0,0.0,0,PASS
+3D_NOR,6x6x3,z=0 (z=2 bystander),4/4,0,260,1,0,0.0,0,PASS
+3D_FANOUT,7x7x3,"z=0,1 (z=2 bystander)",2/2,0,500,1,0,0.0,0,PASS
+3D_AND,8x8x4,"z=0,1,2 (z=3 bystander)",4/4,0,900,1,1,0.0,0,PASS
+3D_CROSSOVER,8x8x3,"z=0,1 (z=2 bystander)",4/4 (64/64 OA),0,1100,1,1,0.0,0,PASS

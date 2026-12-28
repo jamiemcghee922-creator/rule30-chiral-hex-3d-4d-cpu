@@ -1,0 +1,13 @@
+cycle,EN_CNT,state_before,state_expected,state_observed,c0_expected,c0_observed,c1_expected,c1_observed,slave_carry_residual_bits,z2_leak,sponge_leak,pass
+1,1,00,01,01,0,0,0,0,0,0,0,True
+2,1,01,10,10,1,1,0,0,0,0,0,True
+3,1,10,11,11,0,0,0,0,0,0,0,True
+4,1,11,00,00,1,1,1,1,0,0,0,True
+5,1,00,01,01,0,0,0,0,0,0,0,True
+6,1,01,10,10,1,1,0,0,0,0,0,True
+7,1,10,11,11,0,0,0,0,0,0,0,True
+8,1,11,00,00,1,1,1,1,0,0,0,True
+9,1,00,01,01,0,0,0,0,0,0,0,True
+10,1,01,10,10,1,1,0,0,0,0,0,True
+11,0,10,10,10,0,0,0,0,0,0,0,True
+12,0,10,10,10,0,0,0,0,0,0,0,True

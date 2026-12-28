@@ -1,0 +1,119 @@
+{
+  "milestone": "M2_Autonomous_Programmable_2Bit_3D_Tiny_CPU",
+  "lattice": [
+    50,
+    50,
+    3
+  ],
+  "W": 4,
+  "H_total": 7500,
+  "active_hexes": 1432,
+  "z2_bystander_hexes": 2500,
+  "sponge_hexes": 3568,
+  "clock_stages_K": 36,
+  "P_clk": 324,
+  "compiled_gate_table_sha256_progA": "cbd84289104378d15d40c45cc27f1650f91b7fbe74c34768fd4013e666ecafe2",
+  "compiled_gate_table_sha256_progB": "cbd84289104378d15d40c45cc27f1650f91b7fbe74c34768fd4013e666ecafe2",
+  "identical_hardware_verified": true,
+  "locality": {
+    "n_gates": 7158,
+    "n_links": 20906,
+    "n_horiz_links": 18198,
+    "n_z_via_links": 2708,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 1,
+    "perimeter_ports": 1,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        22,
+        0,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "dist_hop_info": {
+    "ENS": [
+      28,
+      19,
+      27,
+      37
+    ],
+    "ENM": [
+      13,
+      14,
+      27,
+      25
+    ],
+    "PHI1": [
+      11,
+      13,
+      34,
+      32
+    ],
+    "PHI2": [
+      13,
+      22,
+      36,
+      40
+    ]
+  },
+  "progA": {
+    "program": [
+      "INC",
+      "INC",
+      "INV",
+      "NOP"
+    ],
+    "n_cycles": 12,
+    "total_ticks": 4518,
+    "errors": 0,
+    "max_z2_leak": 0,
+    "max_sponge_leak": 0,
+    "max_rom_drift": 0,
+    "cbar_drift": 0,
+    "limit_cycle": {
+      "found": true,
+      "period_cycles": 8,
+      "period_ticks": 2592,
+      "sha256": "fbf939906a790064",
+      "exact_matches": 3,
+      "total_checks": 3,
+      "total_lattice_bits": 180000
+    },
+    "verdict": "PASS"
+  },
+  "progB": {
+    "program": [
+      "INC",
+      "INV",
+      "INC",
+      "CLR"
+    ],
+    "n_cycles": 12,
+    "total_ticks": 4518,
+    "errors": 0,
+    "max_z2_leak": 0,
+    "max_sponge_leak": 0,
+    "max_rom_drift": 0,
+    "cbar_drift": 0,
+    "limit_cycle": {
+      "found": true,
+      "period_cycles": 4,
+      "period_ticks": 1296,
+      "sha256": "935185231cab14b6",
+      "exact_matches": 7,
+      "total_checks": 7,
+      "total_lattice_bits": 180000
+    },
+    "verdict": "PASS"
+  },
+  "verdict": "PASS"
+}

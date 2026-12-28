@@ -24,11 +24,11 @@ SOFTWARE.
 
 NOTE ON THE PAPER
 
-The MIT License above applies to the software in this repository
-(viewer/ChiralHex_Layout_Viewer.html).
+The MIT License above applies to the software in this repository:
+scripts/, layout_engine/, verify/, run_all.sh and viewer/ChiralHex_Layout_Viewer.html.
 
 The paper (Paper6_Chiral_Hex_3D_4D_Autonomous_CPU_and_Layout.md and .pdf,
-literature_check_notes.md and figures/) is licensed separately under the
+literature_check_notes.md, figures/ and data/) is licensed separately under the
 Creative Commons Attribution 4.0 International License (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 

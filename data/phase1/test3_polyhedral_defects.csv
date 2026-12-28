@@ -1,0 +1,8 @@
+case,test_type,curvature_K,apex_degree,wire_hops,trials_passed,bit_errors,surviving_breather_bits,arrival_tick_min,arrival_tick_max,spontaneous_bits_in0,verdict
+6fold_alt_86_30_seam_pinning,seam_breather_pinning,0,6,1,4/4,0,49,,,0,PASS
+5fold_frustrated_30_30_seam_pinning,seam_breather_pinning,+pi/3,5,1,0/4,4,0,,,0,KILLED
+5fold_frustrated_86_86_seam_pinning,seam_breather_pinning,+pi/3,5,1,0/4,4,0,,,0,KILLED
+6fold_180deg_antipodal_straight,antipodal_180deg_traversal,0,6,2,8/8,0,,155,161,0,PASS (exact 180-deg straight exit)
+5fold_deflected_minus36deg_s0_to_s2,antipodal_180deg_traversal,+pi/3,5,2,8/8,0,,107,109,0,PARTIAL (forced -36 deg bend; 180-deg collinearity KILLED)
+5fold_deflected_plus36deg_s0_to_s3,antipodal_180deg_traversal,+pi/3,5,2,8/8,0,,108,110,0,PARTIAL (forced +36 deg bend; 180-deg collinearity KILLED)
+5fold_detour_deg6_ring1_collar,defect_avoidance_detour,+pi/3 (bypassed),5 (detoured via deg-6 collar),4,8/8,0,,157,159,0,"PASS (open detour 0 err, +2 hops, +2 ticks; closed loop PARTIAL +60 deg holonomy)"

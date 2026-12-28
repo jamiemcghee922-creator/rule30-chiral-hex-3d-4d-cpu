@@ -1,0 +1,5 @@
+A_in,B_in,A_out_expected,B_out_expected,trials_passed,trials_total,bit_errors,t_arr_A_min,t_arr_A_max,t_arr_B_min,t_arr_B_max,max_bp,bystander_z2_leak_bits,min_bulk_d3_lock
+0,0,0,0,16,16,0,,,,,0.0,0,1.0
+0,1,0,1,16,16,0,,,532,535,0.0,0,1.0
+1,0,1,0,16,16,0,191,194,,,0.0,0,1.0
+1,1,1,1,16,16,0,191,194,532,535,0.0,0,1.0

@@ -1,0 +1,38 @@
+{
+  "title": "Chiral Hex Layout Viewer",
+  "author": true,
+  "layoutName": "Phase 5-scale Branching + RAM 3D CPU",
+  "hover": "(40, 93, 0) — wire Z | hop 33 | skew 0 / budget null | pulse margin null",
+  "badges": "routed\n0 violations\nverifier\nsimulation\nz=2 leak 0\nskew 112\npulse margin 13",
+  "tipReset": {
+    "afterLayout": "Hover a site to inspect (q, r, z), net, hop count and skew/pulse status.",
+    "afterFloor": "Hover a site to inspect (q, r, z), net, hop count and skew/pulse status."
+  },
+  "scaledHover": {
+    "tip": "(14, 31, 1) — wire PC1 | hop 102 | skew 20 / budget null | pulse margin null",
+    "fullTip": "(14, 31, 1) — wire PC1 | hop 102 | skew 20 / budget null | pulse margin null",
+    "unscaledTip": "Hover a site to inspect (q, r, z), net, hop count and skew/pulse status.",
+    "sx": 0.5018181818181818,
+    "sy": 0.5024390243902439,
+    "fullScale": 1.4965986394557824,
+    "matches": true,
+    "controlDiffers": true
+  },
+  "stackPixels": {
+    "z0": {
+      "coloured": 57618,
+      "bright": 52360,
+      "opaqueZ2": 0
+    },
+    "stack": {
+      "coloured": 77091,
+      "bright": 107055,
+      "opaqueZ2": 12
+    },
+    "colouredRatio": 1.3379673018848277
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "ok": true
+}

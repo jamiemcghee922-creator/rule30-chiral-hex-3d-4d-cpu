@@ -1,0 +1,9 @@
+cycle,Q_before,X_in,Q_next_exp,Q_next_obs,Cout_exp,Cout_obs,master_bits,slave_residual_bits,z2_leak,sponge_leak,verdict
+1,0,1,1,1,0,0,16,0,0,0,PASS
+2,1,0,1,1,0,0,16,0,0,0,PASS
+3,1,1,0,0,1,1,0,0,0,0,PASS
+4,0,1,1,1,0,0,16,0,0,0,PASS
+5,1,1,0,0,1,1,0,0,0,0,PASS
+6,0,0,0,0,0,0,0,0,0,0,PASS
+7,0,1,1,1,0,0,16,0,0,0,PASS
+8,1,1,0,0,1,1,0,0,0,0,PASS

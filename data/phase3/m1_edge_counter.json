@@ -1,0 +1,320 @@
+{
+  "experiment": "Milestone 1: Edge-Only Perimeter Clock Tree (2-Bit 3D Binary Counter)",
+  "lattice": "12x8x3 (288 hexes, W=4, N=24, live z=2 bystander floor)",
+  "horizontal_bg_junctions_live": 371,
+  "locality": {
+    "n_gates": 288,
+    "n_links": 754,
+    "n_horiz_links": 711,
+    "n_z_via_links": 43,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 10,
+    "perimeter_ports": 10,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        11,
+        2,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        4,
+        7,
+        0
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        11,
+        3,
+        1
+      ],
+      [
+        4,
+        7,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "wire_hops_by_signal": {
+    "EN_CNT": 3,
+    "PHI1": 2,
+    "PHI2": 2,
+    "ENM": 3,
+    "ENS": 2
+  },
+  "ticks_per_clock_cycle": 180,
+  "count_cycles_verified": 10,
+  "hold_cycles_verified": 2,
+  "total_cycles": 12,
+  "total_ticks": 2160,
+  "bit_errors": 0,
+  "host_state_copying": false,
+  "bystander_z2_leak_bits": 0,
+  "adjacent_sponge_leak_bits": 0,
+  "cycles": [
+    {
+      "cycle": 1,
+      "EN_CNT": 1,
+      "state_before": "00",
+      "state_expected": "01",
+      "state_observed": "01",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 2,
+      "EN_CNT": 1,
+      "state_before": "01",
+      "state_expected": "10",
+      "state_observed": "10",
+      "c0_expected": 1,
+      "c0_observed": 1,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 3,
+      "EN_CNT": 1,
+      "state_before": "10",
+      "state_expected": "11",
+      "state_observed": "11",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 4,
+      "EN_CNT": 1,
+      "state_before": "11",
+      "state_expected": "00",
+      "state_observed": "00",
+      "c0_expected": 1,
+      "c0_observed": 1,
+      "c1_expected": 1,
+      "c1_observed": 1,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 5,
+      "EN_CNT": 1,
+      "state_before": "00",
+      "state_expected": "01",
+      "state_observed": "01",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 6,
+      "EN_CNT": 1,
+      "state_before": "01",
+      "state_expected": "10",
+      "state_observed": "10",
+      "c0_expected": 1,
+      "c0_observed": 1,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 7,
+      "EN_CNT": 1,
+      "state_before": "10",
+      "state_expected": "11",
+      "state_observed": "11",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 8,
+      "EN_CNT": 1,
+      "state_before": "11",
+      "state_expected": "00",
+      "state_observed": "00",
+      "c0_expected": 1,
+      "c0_observed": 1,
+      "c1_expected": 1,
+      "c1_observed": 1,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 9,
+      "EN_CNT": 1,
+      "state_before": "00",
+      "state_expected": "01",
+      "state_observed": "01",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 10,
+      "EN_CNT": 1,
+      "state_before": "01",
+      "state_expected": "10",
+      "state_observed": "10",
+      "c0_expected": 1,
+      "c0_observed": 1,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 11,
+      "EN_CNT": 0,
+      "state_before": "10",
+      "state_expected": "10",
+      "state_observed": "10",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    },
+    {
+      "cycle": 12,
+      "EN_CNT": 0,
+      "state_before": "10",
+      "state_expected": "10",
+      "state_observed": "10",
+      "c0_expected": 0,
+      "c0_observed": 0,
+      "c1_expected": 0,
+      "c1_observed": 0,
+      "slave_carry_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "pass": true
+    }
+  ],
+  "ablations": {
+    "cut_perimeter_phi1_tree": {
+      "cycles_tested": 8,
+      "cycle_mismatches": 6,
+      "observed_states": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00"
+      ],
+      "causal_pass": true
+    },
+    "cut_interbit_carry": {
+      "cycles_tested": 8,
+      "cycle_mismatches": 4,
+      "observed_states": [
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00"
+      ],
+      "causal_pass": true
+    },
+    "cut_bit1_up_via": {
+      "cycles_tested": 8,
+      "cycle_mismatches": 4,
+      "observed_states": [
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00"
+      ],
+      "causal_pass": true
+    }
+  },
+  "verdict": "PASS"
+}

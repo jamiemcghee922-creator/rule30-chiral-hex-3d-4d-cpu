@@ -1,0 +1,329 @@
+{
+  "experiment": "Milestone 2: Live Coupled 3D 1-Bit Accumulator",
+  "lattice": "7x7x3 (147 hexes, W=4, N=24, live z=2 bystander floor)",
+  "horizontal_bg_junctions_live": 239,
+  "locality": {
+    "n_gates": 48,
+    "n_links": 100,
+    "n_horiz_links": 95,
+    "n_z_via_links": 5,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "ticks_per_clock_cycle": 132,
+  "truth_table_passed": "4/4",
+  "truth_table_errors": 0,
+  "live_trace_cycles": 8,
+  "live_trace_total_ticks": 1056,
+  "live_trace_errors": 0,
+  "host_state_copying": false,
+  "control_port_geometry": "4/7 XY-interior (2 strictly 3D-interior on z=1), 3/7 XY-perimeter",
+  "bystander_z2_leak_bits": 0,
+  "adjacent_sponge_leak_bits": 0,
+  "truth_table": [
+    {
+      "Q_init": 0,
+      "X_in": 0,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "Q_init": 0,
+      "X_in": 1,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "Q_init": 1,
+      "X_in": 0,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "Q_init": 1,
+      "X_in": 1,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 1,
+      "Cout_obs": 1,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "live_cycles": [
+    {
+      "cycle": 1,
+      "Q_before": 0,
+      "X_in": 1,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 2,
+      "Q_before": 1,
+      "X_in": 0,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 3,
+      "Q_before": 1,
+      "X_in": 1,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 1,
+      "Cout_obs": 1,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 4,
+      "Q_before": 0,
+      "X_in": 1,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 5,
+      "Q_before": 1,
+      "X_in": 1,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 1,
+      "Cout_obs": 1,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 6,
+      "Q_before": 0,
+      "X_in": 0,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 7,
+      "Q_before": 0,
+      "X_in": 1,
+      "Q_next_exp": 1,
+      "Q_next_obs": 1,
+      "Cout_exp": 0,
+      "Cout_obs": 0,
+      "master_bits": 16,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    },
+    {
+      "cycle": 8,
+      "Q_before": 1,
+      "X_in": 1,
+      "Q_next_exp": 0,
+      "Q_next_obs": 0,
+      "Cout_exp": 1,
+      "Cout_obs": 1,
+      "master_bits": 0,
+      "slave_residual_bits": 0,
+      "z2_leak": 0,
+      "sponge_leak": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "ablations": {
+    "cut_Q_feedback_wire": {
+      "observed_Q_seq": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "observed_Cout_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_Q_seq": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected_Cout_seq": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "cycle_mismatches": 4,
+      "breaks_accumulation": true
+    },
+    "cut_S_to_M_writeback": {
+      "observed_Q_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed_Cout_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_Q_seq": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected_Cout_seq": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "cycle_mismatches": 7,
+      "breaks_accumulation": true
+    },
+    "cut_Master_UP_via": {
+      "observed_Q_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observed_Cout_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "expected_Q_seq": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected_Cout_seq": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "cycle_mismatches": 6,
+      "breaks_accumulation": true
+    }
+  },
+  "verdict": "PASS"
+}

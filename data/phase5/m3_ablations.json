@@ -1,0 +1,733 @@
+{
+  "milestone": "M3_Causal_Ablation_Suite",
+  "verdict": "PASS",
+  "n_passed": 4,
+  "n_total": 4,
+  "baseline_gate_table_sha256": "7a81207a626be4ccb217492cd744390fd180305401ee5e51c678795d1b9022b2",
+  "max_z2_leak_all": 0,
+  "max_sponge_leak_all": 0,
+  "ablations": {
+    "cut_clock_ring": {
+      "verdict": "PASS",
+      "program_label": "Program A",
+      "program_names": [
+        "INC",
+        "INC",
+        "JZ_SKIP",
+        "NOP"
+      ],
+      "mechanism": "Cut outer hexagonal clock ring feedback (L[59] -> p_OR0); single START wave executes once then ring dies.",
+      "n_cycles": 10,
+      "gate_table_sha256": "a08230c8045653cdffff2067c715800cd96f2801f19409aa4acfec1e23f8fc29",
+      "distinct_from_baseline": true,
+      "locality": {
+        "n_gates": 16008,
+        "n_links": 47100,
+        "n_horiz_links": 41430,
+        "n_z_via_links": 5670,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            40,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "diagnostics": {
+        "frozen_state": {
+          "PC": "01",
+          "ACC": "01",
+          "RAM": "00"
+        },
+        "post_cycle1_transitions": 0,
+        "divergent_cycles_vs_baseline": 10
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "tick": 770,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 2,
+          "tick": 1310,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 3,
+          "tick": 1850,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 4,
+          "tick": 2390,
+          "exec_PC": "11",
+          "exec_OP": "NOP",
+          "exp_PC": "00",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 5,
+          "tick": 2930,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "11",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 6,
+          "tick": 3470,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "01",
+          "exp_ACC": "00",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 7,
+          "tick": 4010,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "00",
+          "obs_PC": "01",
+          "exp_ACC": "00",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 8,
+          "tick": 4550,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 9,
+          "tick": 5090,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 10,
+          "tick": 5630,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        }
+      ]
+    },
+    "cut_branch_zero_wire": {
+      "verdict": "PASS",
+      "program_label": "Program A",
+      "program_names": [
+        "INC",
+        "INC",
+        "JZ_SKIP",
+        "NOP"
+      ],
+      "mechanism": "Cut backward Zero-Flag branch wire (Z -> take_br forced 0); JZ_SKIP degrades from PC+2 to PC+1 when ACC == 00.",
+      "n_cycles": 10,
+      "gate_table_sha256": "8abef5f3fab396020c51e2c51aff41bffe6a5f9ddf8d1d77cba25ea478e60a2b",
+      "distinct_from_baseline": true,
+      "locality": {
+        "n_gates": 15942,
+        "n_links": 46902,
+        "n_horiz_links": 41268,
+        "n_z_via_links": 5634,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            40,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "diagnostics": {
+        "cycles_1_to_6_match_baseline": true,
+        "cycle7_baseline_exp_PC": "00",
+        "cycle7_ablated_obs_PC": "11",
+        "divergent_cycles_vs_baseline": 4
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "tick": 770,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 2,
+          "tick": 1310,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "10",
+          "exp_ACC": "10",
+          "obs_ACC": "10",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 3,
+          "tick": 1850,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "11",
+          "exp_ACC": "10",
+          "obs_ACC": "10",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 4,
+          "tick": 2390,
+          "exec_PC": "11",
+          "exec_OP": "NOP",
+          "exp_PC": "00",
+          "obs_PC": "00",
+          "exp_ACC": "10",
+          "obs_ACC": "10",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 5,
+          "tick": 2930,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "11",
+          "obs_ACC": "11",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 6,
+          "tick": 3470,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "10",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 7,
+          "tick": 4010,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "00",
+          "obs_PC": "11",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 8,
+          "tick": 4550,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "00",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 9,
+          "tick": 5090,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 10,
+          "tick": 5630,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "10",
+          "exp_ACC": "10",
+          "obs_ACC": "10",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        }
+      ]
+    },
+    "cut_ram_up_via": {
+      "verdict": "PASS",
+      "program_label": "Program B",
+      "program_names": [
+        "INC",
+        "SWAP_RAM",
+        "JZ_SKIP",
+        "INV"
+      ],
+      "mechanism": "Cut upward 3D retention vias in R0 & R1 P=2 latches; writable 3D RAM fails to retain/return stored bits.",
+      "n_cycles": 10,
+      "gate_table_sha256": "91013d435f31f0b9f07ff856f53a3b408fc788879f507423f8b8a3b2b70b167f",
+      "distinct_from_baseline": true,
+      "locality": {
+        "n_gates": 16008,
+        "n_links": 47100,
+        "n_horiz_links": 41444,
+        "n_z_via_links": 5656,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            40,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "diagnostics": {
+        "ram_nonzero_cycles": 0,
+        "cycle2_baseline_exp_RAM": "01",
+        "cycle2_ablated_obs_RAM": "00",
+        "divergent_cycles_vs_baseline": 9
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "tick": 770,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": true
+        },
+        {
+          "cycle": 2,
+          "tick": 1310,
+          "exec_PC": "01",
+          "exec_OP": "SWAP_RAM",
+          "exp_PC": "10",
+          "obs_PC": "10",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 3,
+          "tick": 1850,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "00",
+          "obs_PC": "00",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 4,
+          "tick": 2390,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 5,
+          "tick": 2930,
+          "exec_PC": "01",
+          "exec_OP": "SWAP_RAM",
+          "exp_PC": "10",
+          "obs_PC": "10",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 6,
+          "tick": 3470,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "00",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 7,
+          "tick": 4010,
+          "exec_PC": "11",
+          "exec_OP": "INV",
+          "exp_PC": "00",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "01",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 8,
+          "tick": 4550,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "10",
+          "exp_ACC": "11",
+          "obs_ACC": "00",
+          "exp_RAM": "01",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 9,
+          "tick": 5090,
+          "exec_PC": "01",
+          "exec_OP": "SWAP_RAM",
+          "exp_PC": "10",
+          "obs_PC": "00",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "11",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 10,
+          "tick": 5630,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "01",
+          "exp_RAM": "11",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        }
+      ]
+    },
+    "cut_rom_to_alu": {
+      "verdict": "PASS",
+      "program_label": "Program A",
+      "program_names": [
+        "INC",
+        "INC",
+        "JZ_SKIP",
+        "NOP"
+      ],
+      "mechanism": "Cut ROM opcode feeds (OP0, OP1) into ALU gating; programmed ALU opcodes stop executing while PC still advances.",
+      "n_cycles": 10,
+      "gate_table_sha256": "a548050468169f010db48be69d8a141a1e7994398ec04bf4cfe2d371d6bde5a9",
+      "distinct_from_baseline": true,
+      "locality": {
+        "n_gates": 15978,
+        "n_links": 47010,
+        "n_horiz_links": 41370,
+        "n_z_via_links": 5640,
+        "max_link_dist": 1,
+        "max_dz": 1,
+        "locality_violations": 0,
+        "write_conflicts": 0,
+        "strictly_local": true
+      },
+      "port_audit": {
+        "total_host_ports": 1,
+        "perimeter_ports": 1,
+        "interior_ports": 0,
+        "perimeter_port_coords": [
+          [
+            40,
+            0,
+            1
+          ]
+        ],
+        "perimeter_only": true
+      },
+      "max_z2_leak": 0,
+      "max_sponge_leak": 0,
+      "max_rom_drift": 0,
+      "cbar_drift": 0,
+      "diagnostics": {
+        "acc_nonzero_cycles": 0,
+        "pc_transitions": 9,
+        "divergent_cycles_vs_baseline": 10
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "tick": 770,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "01",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 2,
+          "tick": 1310,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "10",
+          "exp_ACC": "10",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 3,
+          "tick": 1850,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "00",
+          "exp_ACC": "10",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 4,
+          "tick": 2390,
+          "exec_PC": "11",
+          "exec_OP": "NOP",
+          "exp_PC": "00",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 5,
+          "tick": 2930,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "10",
+          "exp_ACC": "11",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 6,
+          "tick": 3470,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "00",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 7,
+          "tick": 4010,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "00",
+          "obs_PC": "01",
+          "exp_ACC": "00",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 8,
+          "tick": 4550,
+          "exec_PC": "00",
+          "exec_OP": "INC",
+          "exp_PC": "01",
+          "obs_PC": "10",
+          "exp_ACC": "01",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 9,
+          "tick": 5090,
+          "exec_PC": "01",
+          "exec_OP": "INC",
+          "exp_PC": "10",
+          "obs_PC": "00",
+          "exp_ACC": "10",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        },
+        {
+          "cycle": 10,
+          "tick": 5630,
+          "exec_PC": "10",
+          "exec_OP": "JZ_SKIP",
+          "exp_PC": "11",
+          "obs_PC": "01",
+          "exp_ACC": "10",
+          "obs_ACC": "00",
+          "exp_RAM": "00",
+          "obs_RAM": "00",
+          "pass_vs_baseline": false
+        }
+      ]
+    }
+  }
+}

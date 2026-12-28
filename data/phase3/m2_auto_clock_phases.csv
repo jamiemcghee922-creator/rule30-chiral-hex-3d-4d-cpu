@@ -1,0 +1,5 @@
+phase,tap_stage,num_pulses_after_t300,period_ticks,pulse_width_ticks,first_rise_after_t300
+CAPTURE,0,11,216,27,470
+CLEAR_M,6,12,216,27,308
+TRANSFER,12,12,216,27,362
+CLEAR_S,18,11,216,27,416

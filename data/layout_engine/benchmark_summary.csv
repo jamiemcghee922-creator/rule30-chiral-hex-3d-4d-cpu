@@ -1,0 +1,4 @@
+name,routed,footprint_w,footprint_h,footprint_z,active_sites,wire_steps,via_steps,max_hop_skew,min_pulse_width_margin,runtime_sec,violations,verify_ok,simulation_ok,z2_leak_cells
+phase4_cpu,1,66,66,3,2712,3190,237,112,13,7.307,0,1,1,0
+phase5_cpu,1,120,120,3,11288,14371,970,198,7,60.911,0,1,1,0
+compact_stress,1,108,108,3,11282,14365,970,198,11,51.762,0,1,1,0

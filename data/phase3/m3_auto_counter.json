@@ -1,0 +1,334 @@
+{
+  "milestone": "M3_autonomous_self_clocked_2bit_counter",
+  "verdict": "PASS",
+  "lattice": {
+    "L_q": 38,
+    "L_r": 38,
+    "L_z": 3,
+    "H": 4332,
+    "W": 4,
+    "active_hexes": 707,
+    "z2_bystander_hexes": 1444,
+    "sponge_hexes": 2181
+  },
+  "clock_to_counter_dist_hops": {
+    "PHI1": [
+      9,
+      17
+    ],
+    "ENM": [
+      9,
+      18,
+      5
+    ],
+    "PHI2": [
+      14,
+      14
+    ],
+    "ENS": [
+      12,
+      19
+    ]
+  },
+  "start_pulse_ticks": 10,
+  "P_clk_ticks": 216,
+  "locality": {
+    "n_gates": 3432,
+    "n_links": 9898,
+    "n_horiz_links": 8217,
+    "n_z_via_links": 1681,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 1,
+    "perimeter_ports": 1,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        0,
+        8,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "autonomous_run": {
+    "n_cycles": 10,
+    "total_ticks": 2440,
+    "errors": 0,
+    "observed_seq": [
+      "01",
+      "10",
+      "11",
+      "00",
+      "01",
+      "10",
+      "11",
+      "00",
+      "01",
+      "10"
+    ],
+    "expected_seq": [
+      "01",
+      "10",
+      "11",
+      "00",
+      "01",
+      "10",
+      "11",
+      "00",
+      "01",
+      "10"
+    ],
+    "cycles": [
+      {
+        "cycle": 1,
+        "sample_tick": 260,
+        "expected": "01",
+        "observed": "01",
+        "Q1": 0,
+        "Q0": 1,
+        "bM0b": 0,
+        "bM1b": 0,
+        "bM0a": 8,
+        "bM1a": 7,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 8,
+        "pass": true
+      },
+      {
+        "cycle": 2,
+        "sample_tick": 476,
+        "expected": "10",
+        "observed": "10",
+        "Q1": 1,
+        "Q0": 0,
+        "bM0b": 7,
+        "bM1b": 8,
+        "bM0a": 0,
+        "bM1a": 0,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 0,
+        "pass": true
+      },
+      {
+        "cycle": 3,
+        "sample_tick": 692,
+        "expected": "11",
+        "observed": "11",
+        "Q1": 1,
+        "Q0": 1,
+        "bM0b": 7,
+        "bM1b": 8,
+        "bM0a": 8,
+        "bM1a": 7,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 8,
+        "pass": true
+      },
+      {
+        "cycle": 4,
+        "sample_tick": 908,
+        "expected": "00",
+        "observed": "00",
+        "Q1": 0,
+        "Q0": 0,
+        "bM0b": 0,
+        "bM1b": 0,
+        "bM0a": 0,
+        "bM1a": 0,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 0,
+        "pass": true
+      },
+      {
+        "cycle": 5,
+        "sample_tick": 1124,
+        "expected": "01",
+        "observed": "01",
+        "Q1": 0,
+        "Q0": 1,
+        "bM0b": 0,
+        "bM1b": 0,
+        "bM0a": 8,
+        "bM1a": 7,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 8,
+        "pass": true
+      },
+      {
+        "cycle": 6,
+        "sample_tick": 1340,
+        "expected": "10",
+        "observed": "10",
+        "Q1": 1,
+        "Q0": 0,
+        "bM0b": 7,
+        "bM1b": 8,
+        "bM0a": 0,
+        "bM1a": 0,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 0,
+        "pass": true
+      },
+      {
+        "cycle": 7,
+        "sample_tick": 1556,
+        "expected": "11",
+        "observed": "11",
+        "Q1": 1,
+        "Q0": 1,
+        "bM0b": 7,
+        "bM1b": 8,
+        "bM0a": 8,
+        "bM1a": 7,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 8,
+        "pass": true
+      },
+      {
+        "cycle": 8,
+        "sample_tick": 1772,
+        "expected": "00",
+        "observed": "00",
+        "Q1": 0,
+        "Q0": 0,
+        "bM0b": 0,
+        "bM1b": 0,
+        "bM0a": 0,
+        "bM1a": 0,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 0,
+        "pass": true
+      },
+      {
+        "cycle": 9,
+        "sample_tick": 1988,
+        "expected": "01",
+        "observed": "01",
+        "Q1": 0,
+        "Q0": 1,
+        "bM0b": 0,
+        "bM1b": 0,
+        "bM0a": 8,
+        "bM1a": 7,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 8,
+        "pass": true
+      },
+      {
+        "cycle": 10,
+        "sample_tick": 2204,
+        "expected": "10",
+        "observed": "10",
+        "Q1": 1,
+        "Q0": 0,
+        "bM0b": 7,
+        "bM1b": 8,
+        "bM0a": 0,
+        "bM1a": 0,
+        "bS0b": 0,
+        "bS0a": 0,
+        "bC0": 0,
+        "pass": true
+      }
+    ]
+  },
+  "leaks": {
+    "z2_bystander": 0,
+    "sponge": 0
+  },
+  "ablations": {
+    "cut_clock_ring": {
+      "cycles_tested": 8,
+      "errors": 6,
+      "observed_seq": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01"
+      ],
+      "expected_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "z2_bystander_leak": 0,
+      "verdict": "PASS"
+    },
+    "cut_interbit_carry": {
+      "cycles_tested": 8,
+      "errors": 4,
+      "observed_seq": [
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00"
+      ],
+      "expected_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "z2_bystander_leak": 0,
+      "verdict": "PASS"
+    },
+    "cut_bit1_up_via": {
+      "cycles_tested": 8,
+      "errors": 4,
+      "observed_seq": [
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00",
+        "01",
+        "00"
+      ],
+      "expected_seq": [
+        "01",
+        "10",
+        "11",
+        "00",
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "z2_bystander_leak": 0,
+      "verdict": "PASS"
+    }
+  }
+}

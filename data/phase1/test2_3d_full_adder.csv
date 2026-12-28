@@ -1,0 +1,9 @@
+A,B,Cin,Sum_expected,Cout_expected,Sum_observed,Cout_observed,Sum_cls,Cout_cls,bit_error,max_bp,bystander_z3_leak_bits
+0,0,0,0,0,0,0,CHAOS_p1,CHAOS_p1,0,0.0,0
+0,0,1,1,0,1,0,S,CHAOS_p1,0,0.0,0
+0,1,0,1,0,1,0,S,CHAOS_p1,0,0.0,0
+0,1,1,0,1,0,1,CHAOS_p1,S,0,0.0,0
+1,0,0,1,0,1,0,S,CHAOS_p1,0,0.0,0
+1,0,1,0,1,0,1,CHAOS_p1,S,0,0.0,0
+1,1,0,0,1,0,1,CHAOS_p1,S,0,0.0,0
+1,1,1,1,1,1,1,S,S,0,0.0,0

@@ -1,0 +1,8 @@
+transition,expected_state,observed_state,residual_bits,exact_period_P,phases_tested,failures,bystander_z2_leak,sponge_leak,verdict
+0 -> HOLD (600 ticks),0,0,0,1,1/1,0,0,0,PASS
+0 -> SET -> 1 -> HOLD (10xP=710 ticks),1,1,9,71,71/71,0,0,0,PASS
+"1 -> SET -> 1 (idempotent, all P phases)",1,1,9,71,71/71,0,0,0,PASS
+"1 -> RESET -> 0 -> HOLD (all P phases, <= 17 ticks)",0,0,0,1,71/71,0,0,0,PASS
+0 -> RESET -> 0 (idempotent),0,0,0,1,1/1,0,0,0,PASS
+"SET=1, RESET=1 -> 0 (RESET-dominant, all P phases)",0,0,0,1,71/71,0,0,0,PASS
+5-cycle SET/HOLD/READ/RESET/HOLD/READ stress test,0,0,0,71,5/5 cycles,0,0,0,PASS

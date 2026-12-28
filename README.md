@@ -2,7 +2,7 @@
 
 **Author:** Jamie McGhee (`jamiemcghee922-creator`), Darwin, NT, Australia  
 **Date:** 28 December 2026  
-**Status:** Public preprint (companion extension to Paper 5)  
+**Status:** Public preprint (companion extension to Paper 5), v1.1.0  
 **Physical Claims:** None. Discrete deterministic two-state cellular automata on stacked hexagonal lattices.
 
 ---
@@ -10,6 +10,8 @@
 ## Overview
 
 This repository is the **Paper 6** package. It extends [Paper 5](https://github.com/jamiemcghee922-creator/rule30-chiral-hex-universal-computing) from flat 2D combinational circuits to a self-running 3D stored-program computer, built only from pure two-state `{0, 1}` Rule 30 / Rule 86 dynamics on stacked hexagonal floors (`z = 0`, `z = 1`, and a strictly untouched guard floor `z = 2`).
+
+Version 1.1.0 adds the reproducible verification code: the Phase 1–5 Python simulation scripts, the 3D layout and routing engine, the published benchmark data, and a one-command verifier (`bash run_all.sh`).
 
 Across five verified experimental phases, the paper establishes:
 
@@ -27,6 +29,45 @@ Across five verified experimental phases, the paper establishes:
 3. **Combined-tree router verification, not full end-to-end auto-routed CPU execution.** The layout engine verifies the combined clock/reset trees by full 2-state CA simulation, but does not yet re-simulate the full auto-routed CPU datapath and latches end to end.
 4. **Does not claim to solve Wolfram's 1D Rule 30 problems.** This is a coupled Rule 30 / Rule 86 computing architecture.
 
+## Quickstart: verify everything
+
+Requires Python 3.9 or later and `sha256sum` (standard on Linux; on macOS use `shasum -a 256 -c SHA256SUMS.txt` or install GNU coreutils).
+
+```bash
+pip install -r requirements.txt
+bash run_all.sh
+```
+
+`bash run_all.sh` (default mode) takes roughly 1.5 minutes on a typical laptop. It:
+
+1. checks `SHA256SUMS.txt` (file integrity of every tracked file);
+2. runs a hygiene self-check (no local absolute paths or internal names, no `__pycache__`/`.pyc`, valid UTF-8, valid JSON and CSV);
+3. cross-checks the published Phase 1–5 and layout-engine metrics stored in `data/`;
+4. exhaustively checks the Phase 5 algebraic gate equations over all `384/384` valid `(OP, PC, ACC, RAM)` states;
+5. re-runs live simulations in a temporary directory and compares the fresh output with `data/`: Phase 1 Test 3 (4D crossing and 5-fold obstruction), all of Phase 2, all of Phase 3, Phase 4 M1, and Phase 5 M1 (branching + RAM unit);
+6. re-runs the 3D layout engine live on the `phase4_cpu` benchmark, including layout verification, the combined clock/reset tree simulation, the single-writer check, and the `10/10` built-in fault-injection tests, and compares the result with the published benchmark data.
+
+For the complete rebuild, run:
+
+```bash
+bash run_all.sh --full
+```
+
+`--full` re-runs every Phase 1–5 experiment and figure script, re-runs Phase 5 Programs C and D on the identical compiled hardware, and rebuilds all three layout benchmarks, the layout summary figure and the viewer. It takes on the order of 25–35 minutes. Fresh outputs are compared with the published data, ignoring wall-clock `runtime_sec` values.
+
+All re-runs write only to a temporary directory, so the published `data/` is never modified. The verifier exits with a non-zero status if any check fails.
+
+### Re-running a single experiment yourself
+
+Each experiment script writes its results to `data/phaseN/` by default. To avoid overwriting the published data, point it at another directory:
+
+```bash
+mkdir -p /tmp/p6/phase2
+PAPER6_DATA_DIR=/tmp/p6/phase2 python3 scripts/phase2/exp_m2_accumulator.py
+```
+
+The layout benchmark runner writes to `data/layout_engine/` by default; override with `PAPER6_LAYOUT_OUT`. Figure scripts write to `rebuilt_figures/` (override with `PAPER6_IMG_DIR`), and the viewer builder writes to `rebuilt_figures/layout_engine/` (override with `PAPER6_VIEWER_OUT`).
+
 ## Files
 
 | Path | Contents |
@@ -36,17 +77,30 @@ Across five verified experimental phases, the paper establishes:
 | `figures/` | The 8 figures used in the paper (PNG). |
 | `literature_check_notes.md` | Literature and prior-art check notes, with the references used in the paper. |
 | `viewer/ChiralHex_Layout_Viewer.html` | Standalone offline interactive 3D layout viewer. |
+| `scripts/phase1/` … `scripts/phase5/` | Phase 1–5 simulation, CPU and figure scripts. |
+| `layout_engine/src/` | 3D layout and routing engine: CA core, netlists, router, and verifier with the built-in fault-injection tests. |
+| `layout_engine/scripts/` | Layout benchmark runner, summary figure script, and viewer builder. |
+| `data/phase1/` … `data/phase5/` | Published Phase 1–5 result data (JSON and CSV). |
+| `data/layout_engine/` | Layout benchmark results (JSON), summary (CSV), and viewer browser-check report (JSON). |
+| `verify/verify_all.py` | Live verification checks (default and `--full`). |
+| `verify/hygiene_scan.py` | Hygiene self-check. |
+| `run_all.sh` | One-command verification. |
+| `requirements.txt` | Python dependencies (`numpy`, `matplotlib`). |
 | `CITATION.cff` | Citation metadata. |
 | `.zenodo.json` | Zenodo archive metadata. |
-| `LICENSE` | MIT for the viewer; CC BY 4.0 for the paper, notes and figures. |
+| `LICENSE` | MIT for the software and viewer; CC BY 4.0 for the paper, notes, figures and data. |
 | `SHA256SUMS.txt` | SHA-256 checksums of the files in this repository. |
 
 ## Open the 3D Layout Viewer
 
 Download or clone this repository, then open `viewer/ChiralHex_Layout_Viewer.html` in any web browser (double-click the file). It runs entirely offline and does not need a server or an internet connection.
 
-## Verify checksums
+## Verify checksums only
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 ```
+
+## License
+
+The software (`scripts/`, `layout_engine/`, `verify/`, `run_all.sh` and `viewer/`) is released under the MIT License. The paper, literature notes, figures and data are released under CC BY 4.0. See `LICENSE`.

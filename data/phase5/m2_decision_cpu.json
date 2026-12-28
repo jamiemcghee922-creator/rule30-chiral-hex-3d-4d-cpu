@@ -1,0 +1,2340 @@
+{
+  "milestone": "M2_Autonomous_Decision_Making_3D_CPU",
+  "verdict": "PASS",
+  "lattice": {
+    "L_q": 88,
+    "L_r": 88,
+    "L_z": 3,
+    "W": 4,
+    "H": 23232
+  },
+  "clock": {
+    "K": 60,
+    "P_clk": 540,
+    "start_pulse_ticks": 10,
+    "port_drives_empty_from_t": 11
+  },
+  "dist_hop_info": {
+    "PHI1": [
+      30,
+      60,
+      42,
+      42,
+      60,
+      60
+    ],
+    "PHI2": [
+      14,
+      26,
+      36,
+      51,
+      55,
+      77
+    ],
+    "ENS": [
+      15,
+      25,
+      39,
+      66,
+      49,
+      77
+    ],
+    "ENM": [
+      24,
+      38,
+      25,
+      43,
+      67,
+      64
+    ]
+  },
+  "locality": {
+    "n_gates": 16008,
+    "n_links": 47100,
+    "n_horiz_links": 41442,
+    "n_z_via_links": 5658,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 1,
+    "perimeter_ports": 1,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        40,
+        0,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "gate_table_sha256": "7a81207a626be4ccb217492cd744390fd180305401ee5e51c678795d1b9022b2",
+  "identical_hardware_verified": true,
+  "rom_coords": {
+    "ROM[0][0]": [
+      36,
+      30,
+      0
+    ],
+    "ROM[0][1]": [
+      36,
+      30,
+      1
+    ],
+    "ROM[0][2]": [
+      29,
+      33,
+      1
+    ],
+    "ROM[1][0]": [
+      36,
+      35,
+      0
+    ],
+    "ROM[1][1]": [
+      36,
+      35,
+      1
+    ],
+    "ROM[1][2]": [
+      29,
+      38,
+      1
+    ],
+    "ROM[2][0]": [
+      36,
+      40,
+      0
+    ],
+    "ROM[2][1]": [
+      36,
+      40,
+      1
+    ],
+    "ROM[2][2]": [
+      29,
+      43,
+      1
+    ],
+    "ROM[3][0]": [
+      36,
+      45,
+      0
+    ],
+    "ROM[3][1]": [
+      36,
+      45,
+      1
+    ],
+    "ROM[3][2]": [
+      29,
+      48,
+      1
+    ]
+  },
+  "layout": {
+    "ring": [
+      [
+        43,
+        7
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        45,
+        7
+      ],
+      [
+        46,
+        7
+      ],
+      [
+        47,
+        7
+      ],
+      [
+        48,
+        7
+      ],
+      [
+        49,
+        7
+      ],
+      [
+        50,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        7
+      ],
+      [
+        53,
+        7
+      ],
+      [
+        54,
+        7
+      ],
+      [
+        55,
+        7
+      ],
+      [
+        56,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        58,
+        7
+      ],
+      [
+        59,
+        7
+      ],
+      [
+        60,
+        7
+      ],
+      [
+        61,
+        7
+      ],
+      [
+        62,
+        7
+      ],
+      [
+        63,
+        7
+      ],
+      [
+        64,
+        7
+      ],
+      [
+        65,
+        7
+      ],
+      [
+        66,
+        7
+      ],
+      [
+        67,
+        7
+      ],
+      [
+        68,
+        7
+      ],
+      [
+        69,
+        7
+      ],
+      [
+        70,
+        7
+      ],
+      [
+        71,
+        7
+      ],
+      [
+        72,
+        7
+      ],
+      [
+        73,
+        7
+      ],
+      [
+        73,
+        8
+      ],
+      [
+        73,
+        9
+      ],
+      [
+        73,
+        10
+      ],
+      [
+        73,
+        11
+      ],
+      [
+        73,
+        12
+      ],
+      [
+        73,
+        13
+      ],
+      [
+        73,
+        14
+      ],
+      [
+        73,
+        15
+      ],
+      [
+        73,
+        16
+      ],
+      [
+        73,
+        17
+      ],
+      [
+        73,
+        18
+      ],
+      [
+        73,
+        19
+      ],
+      [
+        73,
+        20
+      ],
+      [
+        73,
+        21
+      ],
+      [
+        73,
+        22
+      ],
+      [
+        73,
+        23
+      ],
+      [
+        73,
+        24
+      ],
+      [
+        73,
+        25
+      ],
+      [
+        73,
+        26
+      ],
+      [
+        73,
+        27
+      ],
+      [
+        73,
+        28
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        73,
+        30
+      ],
+      [
+        73,
+        31
+      ],
+      [
+        73,
+        32
+      ],
+      [
+        73,
+        33
+      ],
+      [
+        73,
+        34
+      ],
+      [
+        73,
+        35
+      ],
+      [
+        73,
+        36
+      ],
+      [
+        73,
+        37
+      ],
+      [
+        72,
+        38
+      ],
+      [
+        71,
+        39
+      ],
+      [
+        70,
+        40
+      ],
+      [
+        69,
+        41
+      ],
+      [
+        68,
+        42
+      ],
+      [
+        67,
+        43
+      ],
+      [
+        66,
+        44
+      ],
+      [
+        65,
+        45
+      ],
+      [
+        64,
+        46
+      ],
+      [
+        63,
+        47
+      ],
+      [
+        62,
+        48
+      ],
+      [
+        61,
+        49
+      ],
+      [
+        60,
+        50
+      ],
+      [
+        59,
+        51
+      ],
+      [
+        58,
+        52
+      ],
+      [
+        57,
+        53
+      ],
+      [
+        56,
+        54
+      ],
+      [
+        55,
+        55
+      ],
+      [
+        54,
+        56
+      ],
+      [
+        53,
+        57
+      ],
+      [
+        52,
+        58
+      ],
+      [
+        51,
+        59
+      ],
+      [
+        50,
+        60
+      ],
+      [
+        49,
+        61
+      ],
+      [
+        48,
+        62
+      ],
+      [
+        47,
+        63
+      ],
+      [
+        46,
+        64
+      ],
+      [
+        45,
+        65
+      ],
+      [
+        44,
+        66
+      ],
+      [
+        43,
+        67
+      ],
+      [
+        42,
+        67
+      ],
+      [
+        41,
+        67
+      ],
+      [
+        40,
+        67
+      ],
+      [
+        39,
+        67
+      ],
+      [
+        38,
+        67
+      ],
+      [
+        37,
+        67
+      ],
+      [
+        36,
+        67
+      ],
+      [
+        35,
+        67
+      ],
+      [
+        34,
+        67
+      ],
+      [
+        33,
+        67
+      ],
+      [
+        32,
+        67
+      ],
+      [
+        31,
+        67
+      ],
+      [
+        30,
+        67
+      ],
+      [
+        29,
+        67
+      ],
+      [
+        28,
+        67
+      ],
+      [
+        27,
+        67
+      ],
+      [
+        26,
+        67
+      ],
+      [
+        25,
+        67
+      ],
+      [
+        24,
+        67
+      ],
+      [
+        23,
+        67
+      ],
+      [
+        22,
+        67
+      ],
+      [
+        21,
+        67
+      ],
+      [
+        20,
+        67
+      ],
+      [
+        19,
+        67
+      ],
+      [
+        18,
+        67
+      ],
+      [
+        17,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        15,
+        67
+      ],
+      [
+        14,
+        67
+      ],
+      [
+        13,
+        67
+      ],
+      [
+        13,
+        66
+      ],
+      [
+        13,
+        65
+      ],
+      [
+        13,
+        64
+      ],
+      [
+        13,
+        63
+      ],
+      [
+        13,
+        62
+      ],
+      [
+        13,
+        61
+      ],
+      [
+        13,
+        60
+      ],
+      [
+        13,
+        59
+      ],
+      [
+        13,
+        58
+      ],
+      [
+        13,
+        57
+      ],
+      [
+        13,
+        56
+      ],
+      [
+        13,
+        55
+      ],
+      [
+        13,
+        54
+      ],
+      [
+        13,
+        53
+      ],
+      [
+        13,
+        52
+      ],
+      [
+        13,
+        51
+      ],
+      [
+        13,
+        50
+      ],
+      [
+        13,
+        49
+      ],
+      [
+        13,
+        48
+      ],
+      [
+        13,
+        47
+      ],
+      [
+        13,
+        46
+      ],
+      [
+        13,
+        45
+      ],
+      [
+        13,
+        44
+      ],
+      [
+        13,
+        43
+      ],
+      [
+        13,
+        42
+      ],
+      [
+        13,
+        41
+      ],
+      [
+        13,
+        40
+      ],
+      [
+        13,
+        39
+      ],
+      [
+        13,
+        38
+      ],
+      [
+        13,
+        37
+      ],
+      [
+        14,
+        36
+      ],
+      [
+        15,
+        35
+      ],
+      [
+        16,
+        34
+      ],
+      [
+        17,
+        33
+      ],
+      [
+        18,
+        32
+      ],
+      [
+        19,
+        31
+      ],
+      [
+        20,
+        30
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        22,
+        28
+      ],
+      [
+        23,
+        27
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        24
+      ],
+      [
+        27,
+        23
+      ],
+      [
+        28,
+        22
+      ],
+      [
+        29,
+        21
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        31,
+        19
+      ],
+      [
+        32,
+        18
+      ],
+      [
+        33,
+        17
+      ],
+      [
+        34,
+        16
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        36,
+        14
+      ],
+      [
+        37,
+        13
+      ],
+      [
+        38,
+        12
+      ],
+      [
+        39,
+        11
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        41,
+        9
+      ],
+      [
+        42,
+        8
+      ]
+    ],
+    "L_qr": [
+      [
+        43,
+        7
+      ],
+      [
+        46,
+        7
+      ],
+      [
+        49,
+        7
+      ],
+      [
+        52,
+        7
+      ],
+      [
+        55,
+        7
+      ],
+      [
+        58,
+        7
+      ],
+      [
+        61,
+        7
+      ],
+      [
+        64,
+        7
+      ],
+      [
+        67,
+        7
+      ],
+      [
+        70,
+        7
+      ],
+      [
+        73,
+        7
+      ],
+      [
+        73,
+        10
+      ],
+      [
+        73,
+        13
+      ],
+      [
+        73,
+        16
+      ],
+      [
+        73,
+        19
+      ],
+      [
+        73,
+        22
+      ],
+      [
+        73,
+        25
+      ],
+      [
+        73,
+        28
+      ],
+      [
+        73,
+        31
+      ],
+      [
+        73,
+        34
+      ],
+      [
+        73,
+        37
+      ],
+      [
+        70,
+        40
+      ],
+      [
+        67,
+        43
+      ],
+      [
+        64,
+        46
+      ],
+      [
+        61,
+        49
+      ],
+      [
+        58,
+        52
+      ],
+      [
+        55,
+        55
+      ],
+      [
+        52,
+        58
+      ],
+      [
+        49,
+        61
+      ],
+      [
+        46,
+        64
+      ],
+      [
+        43,
+        67
+      ],
+      [
+        40,
+        67
+      ],
+      [
+        37,
+        67
+      ],
+      [
+        34,
+        67
+      ],
+      [
+        31,
+        67
+      ],
+      [
+        28,
+        67
+      ],
+      [
+        25,
+        67
+      ],
+      [
+        22,
+        67
+      ],
+      [
+        19,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        13,
+        67
+      ],
+      [
+        13,
+        64
+      ],
+      [
+        13,
+        61
+      ],
+      [
+        13,
+        58
+      ],
+      [
+        13,
+        55
+      ],
+      [
+        13,
+        52
+      ],
+      [
+        13,
+        49
+      ],
+      [
+        13,
+        46
+      ],
+      [
+        13,
+        43
+      ],
+      [
+        13,
+        40
+      ],
+      [
+        13,
+        37
+      ],
+      [
+        16,
+        34
+      ],
+      [
+        19,
+        31
+      ],
+      [
+        22,
+        28
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        28,
+        22
+      ],
+      [
+        31,
+        19
+      ],
+      [
+        34,
+        16
+      ],
+      [
+        37,
+        13
+      ],
+      [
+        40,
+        10
+      ]
+    ],
+    "start_port": [
+      40,
+      0,
+      1
+    ],
+    "phase_taps": [
+      [
+        48,
+        62
+      ],
+      [
+        21,
+        67
+      ],
+      [
+        14,
+        36
+      ],
+      [
+        47,
+        7
+      ]
+    ],
+    "regs": {
+      "PC0": [
+        23,
+        43,
+        0
+      ],
+      "PC1": [
+        23,
+        55,
+        0
+      ],
+      "A0": [
+        52,
+        23,
+        0
+      ],
+      "A1": [
+        47,
+        55,
+        0
+      ],
+      "R0": [
+        63,
+        22,
+        0
+      ],
+      "R1": [
+        63,
+        42,
+        0
+      ]
+    },
+    "rom": {
+      "ROM00": [
+        36,
+        30,
+        0
+      ],
+      "ROM01": [
+        36,
+        30,
+        1
+      ],
+      "ROM02": [
+        29,
+        33,
+        1
+      ],
+      "ROM10": [
+        36,
+        35,
+        0
+      ],
+      "ROM11": [
+        36,
+        35,
+        1
+      ],
+      "ROM12": [
+        29,
+        38,
+        1
+      ],
+      "ROM20": [
+        36,
+        40,
+        0
+      ],
+      "ROM21": [
+        36,
+        40,
+        1
+      ],
+      "ROM22": [
+        29,
+        43,
+        1
+      ],
+      "ROM30": [
+        36,
+        45,
+        0
+      ],
+      "ROM31": [
+        36,
+        45,
+        1
+      ],
+      "ROM32": [
+        29,
+        48,
+        1
+      ]
+    },
+    "comb": {
+      "nA0": [
+        48,
+        28,
+        0
+      ],
+      "nA1": [
+        48,
+        44,
+        0
+      ],
+      "Z": [
+        48,
+        36,
+        0
+      ],
+      "nOP0": [
+        42,
+        36,
+        0
+      ],
+      "is_jz": [
+        42,
+        30,
+        0
+      ],
+      "take_br": [
+        42,
+        50,
+        0
+      ],
+      "inc_pc0": [
+        28,
+        48,
+        0
+      ],
+      "pc0_next": [
+        28,
+        42,
+        0
+      ],
+      "nPC0": [
+        28,
+        52,
+        0
+      ],
+      "inc_pc1": [
+        28,
+        58,
+        0
+      ],
+      "pc1_next": [
+        24,
+        60,
+        0
+      ],
+      "nPC1": [
+        28,
+        38,
+        0
+      ],
+      "sel0": [
+        32,
+        32,
+        0
+      ],
+      "sel1": [
+        32,
+        37,
+        0
+      ],
+      "sel2": [
+        32,
+        42,
+        0
+      ],
+      "sel3": [
+        32,
+        47,
+        0
+      ],
+      "m00": [
+        36,
+        31,
+        0
+      ],
+      "m10": [
+        36,
+        36,
+        0
+      ],
+      "m20": [
+        36,
+        41,
+        0
+      ],
+      "m30": [
+        36,
+        46,
+        0
+      ],
+      "m01": [
+        36,
+        31,
+        1
+      ],
+      "m11": [
+        36,
+        36,
+        1
+      ],
+      "m21": [
+        36,
+        41,
+        1
+      ],
+      "m31": [
+        36,
+        46,
+        1
+      ],
+      "m02": [
+        29,
+        34,
+        1
+      ],
+      "m12": [
+        29,
+        39,
+        1
+      ],
+      "m22": [
+        29,
+        44,
+        1
+      ],
+      "m32": [
+        29,
+        49,
+        1
+      ],
+      "op0_01": [
+        40,
+        33,
+        0
+      ],
+      "op0_23": [
+        40,
+        43,
+        0
+      ],
+      "OP0": [
+        42,
+        40,
+        0
+      ],
+      "op1_01": [
+        40,
+        33,
+        1
+      ],
+      "op1_23": [
+        40,
+        43,
+        1
+      ],
+      "OP1": [
+        42,
+        40,
+        1
+      ],
+      "op2_01": [
+        32,
+        34,
+        1
+      ],
+      "op2_23": [
+        32,
+        46,
+        1
+      ],
+      "OP2": [
+        39,
+        28,
+        1
+      ],
+      "is_alu": [
+        44,
+        29,
+        1
+      ],
+      "alu_op0": [
+        44,
+        32,
+        1
+      ],
+      "alu_op1": [
+        44,
+        38,
+        1
+      ],
+      "is_clr": [
+        48,
+        35,
+        1
+      ],
+      "not_clr": [
+        52,
+        35,
+        1
+      ],
+      "flip0": [
+        48,
+        30,
+        1
+      ],
+      "raw0": [
+        52,
+        29,
+        1
+      ],
+      "alu_A0": [
+        56,
+        28,
+        1
+      ],
+      "inc_carry": [
+        48,
+        40,
+        1
+      ],
+      "flip1": [
+        52,
+        40,
+        1
+      ],
+      "raw1": [
+        56,
+        40,
+        1
+      ],
+      "alu_A1": [
+        56,
+        45,
+        1
+      ],
+      "is_swap": [
+        54,
+        33,
+        0
+      ],
+      "diff0": [
+        58,
+        27,
+        0
+      ],
+      "swap_delta0": [
+        58,
+        31,
+        0
+      ],
+      "A0_next": [
+        53,
+        26,
+        0
+      ],
+      "R0_next": [
+        62,
+        26,
+        0
+      ],
+      "diff1": [
+        58,
+        41,
+        0
+      ],
+      "swap_delta1": [
+        58,
+        36,
+        0
+      ],
+      "A1_next": [
+        55,
+        47,
+        0
+      ],
+      "R1_next": [
+        60,
+        47,
+        0
+      ]
+    }
+  },
+  "program_A": {
+    "program": [
+      1,
+      1,
+      4,
+      0
+    ],
+    "rom_init_sha256": "7e5e5ed3cef36a91bffd777af1d4a235c49797977c8ed050bc464e6db9bed383",
+    "program_names": [
+      "INC",
+      "INC",
+      "JZ_SKIP",
+      "NOP"
+    ],
+    "n_cycles": 16,
+    "total_ticks": 8890,
+    "t_first_sample": 770,
+    "errors": 0,
+    "jz_taken_count": 2,
+    "jz_not_taken_count": 2,
+    "swap_ram_count": 0,
+    "max_z2_leak": 0,
+    "max_sponge_leak": 0,
+    "max_rom_drift": 0,
+    "cbar_drift": 0,
+    "limit_cycle": {
+      "checked": true,
+      "arch_period_cycles": 7,
+      "full_lattice_period_ticks": 3780,
+      "lattice_bits": 557568,
+      "all_exact_match": true,
+      "n_matches": 6,
+      "n_checked": 6,
+      "matches": [
+        {
+          "cyc_prev": 4,
+          "cyc_curr": 11,
+          "exact_equal": true,
+          "sha256": "56fac01cc3063f38"
+        },
+        {
+          "cyc_prev": 5,
+          "cyc_curr": 12,
+          "exact_equal": true,
+          "sha256": "fd41ef7c0cf82687"
+        },
+        {
+          "cyc_prev": 6,
+          "cyc_curr": 13,
+          "exact_equal": true,
+          "sha256": "8559ed24990bfcf1"
+        },
+        {
+          "cyc_prev": 7,
+          "cyc_curr": 14,
+          "exact_equal": true,
+          "sha256": "0d77f64205782fee"
+        },
+        {
+          "cyc_prev": 8,
+          "cyc_curr": 15,
+          "exact_equal": true,
+          "sha256": "5950895ba6a54096"
+        },
+        {
+          "cyc_prev": 9,
+          "cyc_curr": 16,
+          "exact_equal": true,
+          "sha256": "d6269128b190019c"
+        }
+      ]
+    },
+    "verdict": "PASS",
+    "cycles": [
+      {
+        "cycle": 1,
+        "tick": 770,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 2,
+        "tick": 1310,
+        "exec_PC": "01",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 3,
+        "tick": 1850,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "000",
+        "obs_OP": "000",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 4,
+        "tick": 2390,
+        "exec_PC": "11",
+        "exec_OP": "NOP",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 5,
+        "tick": 2930,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 6,
+        "tick": 3470,
+        "exec_PC": "01",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 7,
+        "tick": 4010,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "TAKEN(+2)",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 8,
+        "tick": 4550,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 9,
+        "tick": 5090,
+        "exec_PC": "01",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 10,
+        "tick": 5630,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "000",
+        "obs_OP": "000",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 11,
+        "tick": 6170,
+        "exec_PC": "11",
+        "exec_OP": "NOP",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 12,
+        "tick": 6710,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 13,
+        "tick": 7250,
+        "exec_PC": "01",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 14,
+        "tick": 7790,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "TAKEN(+2)",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 15,
+        "tick": 8330,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 16,
+        "tick": 8870,
+        "exec_PC": "01",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      }
+    ]
+  },
+  "program_B": {
+    "program": [
+      1,
+      5,
+      4,
+      2
+    ],
+    "rom_init_sha256": "140063c68e22f1dc58eb2853d33ea08668a447aa1add7c6e43f5d54bdc5f2a3e",
+    "program_names": [
+      "INC",
+      "SWAP_RAM",
+      "JZ_SKIP",
+      "INV"
+    ],
+    "n_cycles": 24,
+    "total_ticks": 13210,
+    "t_first_sample": 770,
+    "errors": 0,
+    "jz_taken_count": 1,
+    "jz_not_taken_count": 5,
+    "swap_ram_count": 6,
+    "max_z2_leak": 0,
+    "max_sponge_leak": 0,
+    "max_rom_drift": 0,
+    "cbar_drift": 0,
+    "limit_cycle": {
+      "checked": true,
+      "arch_period_cycles": 16,
+      "full_lattice_period_ticks": 8640,
+      "lattice_bits": 557568,
+      "all_exact_match": true,
+      "n_matches": 5,
+      "n_checked": 5,
+      "matches": [
+        {
+          "cyc_prev": 4,
+          "cyc_curr": 20,
+          "exact_equal": true,
+          "sha256": "2909b6a6bfef28a0"
+        },
+        {
+          "cyc_prev": 5,
+          "cyc_curr": 21,
+          "exact_equal": true,
+          "sha256": "3648a037a7e56e59"
+        },
+        {
+          "cyc_prev": 6,
+          "cyc_curr": 22,
+          "exact_equal": true,
+          "sha256": "8df6e748b09795ef"
+        },
+        {
+          "cyc_prev": 7,
+          "cyc_curr": 23,
+          "exact_equal": true,
+          "sha256": "5dee595f836c8a4c"
+        },
+        {
+          "cyc_prev": 8,
+          "cyc_curr": 24,
+          "exact_equal": true,
+          "sha256": "06acacd661911f5b"
+        }
+      ]
+    },
+    "verdict": "PASS",
+    "cycles": [
+      {
+        "cycle": 1,
+        "tick": 770,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "00",
+        "obs_RAM": "00",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 2,
+        "tick": 1310,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 3,
+        "tick": 1850,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "TAKEN(+2)",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 4,
+        "tick": 2390,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 5,
+        "tick": 2930,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 6,
+        "tick": 3470,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "010",
+        "obs_OP": "010",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 7,
+        "tick": 4010,
+        "exec_PC": "11",
+        "exec_OP": "INV",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 8,
+        "tick": 4550,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 9,
+        "tick": 5090,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 10,
+        "tick": 5630,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "010",
+        "obs_OP": "010",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 11,
+        "tick": 6170,
+        "exec_PC": "11",
+        "exec_OP": "INV",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 12,
+        "tick": 6710,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 13,
+        "tick": 7250,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 14,
+        "tick": 7790,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "010",
+        "obs_OP": "010",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 15,
+        "tick": 8330,
+        "exec_PC": "11",
+        "exec_OP": "INV",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 16,
+        "tick": 8870,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "11",
+        "obs_RAM": "11",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 17,
+        "tick": 9410,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 18,
+        "tick": 9950,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "010",
+        "obs_OP": "010",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 19,
+        "tick": 10490,
+        "exec_PC": "11",
+        "exec_OP": "INV",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "00",
+        "obs_ACC": "00",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 20,
+        "tick": 11030,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 21,
+        "tick": 11570,
+        "exec_PC": "01",
+        "exec_OP": "SWAP_RAM",
+        "branch_event": "SWAP",
+        "exp_PC": "10",
+        "obs_PC": "10",
+        "exp_OP": "100",
+        "obs_OP": "100",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 22,
+        "tick": 12110,
+        "exec_PC": "10",
+        "exec_OP": "JZ_SKIP",
+        "branch_event": "NOT_TAKEN(+1)",
+        "exp_PC": "11",
+        "obs_PC": "11",
+        "exp_OP": "010",
+        "obs_OP": "010",
+        "exp_ACC": "01",
+        "obs_ACC": "01",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 23,
+        "tick": 12650,
+        "exec_PC": "11",
+        "exec_OP": "INV",
+        "branch_event": "-",
+        "exp_PC": "00",
+        "obs_PC": "00",
+        "exp_OP": "001",
+        "obs_OP": "001",
+        "exp_ACC": "10",
+        "obs_ACC": "10",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      },
+      {
+        "cycle": 24,
+        "tick": 13190,
+        "exec_PC": "00",
+        "exec_OP": "INC",
+        "branch_event": "-",
+        "exp_PC": "01",
+        "obs_PC": "01",
+        "exp_OP": "101",
+        "obs_OP": "101",
+        "exp_ACC": "11",
+        "obs_ACC": "11",
+        "exp_RAM": "01",
+        "obs_RAM": "01",
+        "slave_bits": 0,
+        "pass": true
+      }
+    ]
+  }
+}

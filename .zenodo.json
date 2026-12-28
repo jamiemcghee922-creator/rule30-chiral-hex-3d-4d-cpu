@@ -7,7 +7,7 @@
       "name": "McGhee, Jamie"
     }
   ],
-  "description": "Paper 6 presenting an autonomous 3D/4D stored-program computing architecture and an automated single-writer 3D circuit layout and routing engine in pure two-state {0, 1} chiral hexagonal Rule 30 / Rule 86 cellular automata, including an offline interactive 3D layout viewer. The architecture is a spatially non-uniform (site-compiled) pure-2-state cellular automaton and a finite 2-bit proof of concept. No physical claim is made.",
+  "description": "Paper 6 presenting an autonomous 3D/4D stored-program computing architecture and an automated single-writer 3D circuit layout and routing engine in pure two-state {0, 1} chiral hexagonal Rule 30 / Rule 86 cellular automata, including an offline interactive 3D layout viewer, the Phase 1-5 simulation scripts, the 3D layout and routing engine source, the benchmark data, and a one-command verification script. The architecture is a spatially non-uniform (site-compiled) pure-2-state cellular automaton and a finite 2-bit proof of concept. No physical claim is made.",
   "keywords": [
     "cellular automata",
     "Rule 30",
@@ -19,5 +19,6 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "publication_date": "2026-12-28"
+  "publication_date": "2026-12-28",
+  "version": "1.1.0"
 }

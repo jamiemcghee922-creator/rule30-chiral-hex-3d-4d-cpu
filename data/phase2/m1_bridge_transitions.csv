@@ -1,0 +1,8 @@
+transition,expected_Q,observed_Q,latch_bits,read48_bits,exact_P,phases_tested,failures,z2_leak,sponge_leak,verdict
+0 -> HOLD (400 ticks),0,0,0,0,1,1/1,0,0,0,PASS
+"0 -> SET_48 -> 1 -> HOLD (200 ticks, P=2)",1,1,15,35,2,2/2,0,0,0,PASS
+"1 -> SET_48 -> 1 (idempotent, all P phases)",1,1,15,52,2,2/2,0,0,0,PASS
+"1 -> RST_48 -> 0 -> HOLD (all P phases, <= 92 ticks)",0,0,0,0,1,2/2,0,0,0,PASS
+0 -> RST_48 -> 0 (idempotent),0,0,0,0,1,1/1,0,0,0,PASS
+"SET_48=1, RST_48=1 -> 0 (RESET-dominant, all P phases)",0,0,0,0,1,2/2,0,0,0,PASS
+3-cycle W=48 SET/HOLD/READ/RST/HOLD stress test,0,0,0,0,2,3/3 cycles,0,0,0,PASS

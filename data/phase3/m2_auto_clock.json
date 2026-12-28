@@ -1,0 +1,129 @@
+{
+  "milestone": "M2_autonomous_3d_clock",
+  "verdict": "PASS",
+  "lattice": {
+    "L_q": 38,
+    "L_r": 38,
+    "L_z": 3,
+    "H": 4332,
+    "W": 4,
+    "active_hexes": 537,
+    "z2_bystander_hexes": 1444,
+    "sponge_hexes": 2351
+  },
+  "architecture": {
+    "K_stages": 24,
+    "clear_gap_stages": 1,
+    "start_pulse_ticks": 10,
+    "start_wire_hops": 17,
+    "clr_wire_hops_min": 10,
+    "clr_wire_hops_max": 10,
+    "tap_stages": {
+      "CAPTURE": 0,
+      "CLEAR_M": 6,
+      "TRANSFER": 12,
+      "CLEAR_S": 18
+    }
+  },
+  "locality": {
+    "n_gates": 2544,
+    "n_links": 7344,
+    "n_horiz_links": 5910,
+    "n_z_via_links": 1434,
+    "max_link_dist": 1,
+    "max_dz": 1,
+    "locality_violations": 0,
+    "write_conflicts": 0,
+    "strictly_local": true
+  },
+  "port_audit": {
+    "total_host_ports": 1,
+    "perimeter_ports": 1,
+    "interior_ports": 0,
+    "perimeter_port_coords": [
+      [
+        0,
+        8,
+        1
+      ]
+    ],
+    "perimeter_only": true
+  },
+  "recurrence": {
+    "t_first": 300,
+    "t_repeat": 516,
+    "P_clk": 216,
+    "state_sha256_16": "b699e15497653885"
+  },
+  "total_sim_ticks": 2800,
+  "exact_autonomous_cycles_verified": 11,
+  "phase_analysis": {
+    "pairwise_overlaps": {
+      "CAPTURE_x_CLEAR_M": 0,
+      "CAPTURE_x_TRANSFER": 0,
+      "CAPTURE_x_CLEAR_S": 0,
+      "CLEAR_M_x_TRANSFER": 0,
+      "CLEAR_M_x_CLEAR_S": 0,
+      "TRANSFER_x_CLEAR_S": 0
+    },
+    "max_pairwise_overlap": 0,
+    "phase_stats": {
+      "CAPTURE": {
+        "num_pulses": 11,
+        "periods": [
+          216
+        ],
+        "widths": [
+          27
+        ],
+        "first_rise": 470
+      },
+      "CLEAR_M": {
+        "num_pulses": 12,
+        "periods": [
+          216
+        ],
+        "widths": [
+          27
+        ],
+        "first_rise": 308
+      },
+      "TRANSFER": {
+        "num_pulses": 12,
+        "periods": [
+          216
+        ],
+        "widths": [
+          27
+        ],
+        "first_rise": 362
+      },
+      "CLEAR_S": {
+        "num_pulses": 11,
+        "periods": [
+          216
+        ],
+        "widths": [
+          27
+        ],
+        "first_rise": 416
+      }
+    }
+  },
+  "leaks": {
+    "z2_bystander": 0,
+    "sponge": 0
+  },
+  "ablation_cut_clock_ring": {
+    "total_ticks": 800,
+    "final_active_bits": 16,
+    "pulses_after_t300": {
+      "CAPTURE": 0,
+      "CLEAR_M": 0,
+      "TRANSFER": 0,
+      "CLEAR_S": 0
+    },
+    "z2_bystander_leak": 0,
+    "verdict": "PASS"
+  }
+}

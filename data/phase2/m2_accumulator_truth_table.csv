@@ -1,0 +1,5 @@
+Q_init,X_in,Q_next_exp,Q_next_obs,Cout_exp,Cout_obs,master_bits,slave_residual_bits,z2_leak,sponge_leak,verdict
+0,0,0,0,0,0,0,0,0,0,PASS
+0,1,1,1,0,0,16,0,0,0,PASS
+1,0,1,1,0,0,16,0,0,0,PASS
+1,1,0,0,1,1,0,0,0,0,PASS
