@@ -2,7 +2,7 @@
 
 **Author:** Jamie McGhee  
 **Date:** 28 December 2026 (ACST)  
-**Status:** Private Preprint — Verified & Ready for Independent Audit  
+**Status:** Public Preprint (v1.0.0) — Independently Audited  
 **Repository / Archive Series:** Companion Extension to Published Paper 5 (*Universal Boolean Computing in Pure 2-State Chiral Hexagonal Rule 30 / Rule 86*)
 
 ---
