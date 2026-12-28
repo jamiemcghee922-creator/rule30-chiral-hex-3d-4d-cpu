@@ -1,0 +1,23 @@
+{
+  "title": "Autonomous 3D/4D Stored-Program Computing and Automated Single-Writer Layout in Pure 2-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "McGhee, Jamie"
+    }
+  ],
+  "description": "Paper 6 presenting an autonomous 3D/4D stored-program computing architecture and an automated single-writer 3D circuit layout and routing engine in pure two-state {0, 1} chiral hexagonal Rule 30 / Rule 86 cellular automata, including an offline interactive 3D layout viewer. The architecture is a spatially non-uniform (site-compiled) pure-2-state cellular automaton and a finite 2-bit proof of concept. No physical claim is made.",
+  "keywords": [
+    "cellular automata",
+    "Rule 30",
+    "Rule 86",
+    "chiral hexagonal lattice",
+    "stored-program computer",
+    "3D circuit layout",
+    "single-writer routing"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "publication_date": "2026-12-28"
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this paper or viewer, please cite it as below.
+title: "Autonomous 3D/4D Stored-Program Computing and Automated Single-Writer Layout in Pure 2-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata"
+authors:
+  - family-names: McGhee
+    given-names: Jamie
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/jamiemcghee922-creator/rule30-chiral-hex-3d-4d-cpu"
+type: generic
+abstract: >-
+  Paper 6 presents an autonomous 3D/4D stored-program computing architecture and
+  an automated single-writer 3D circuit layout and routing engine in pure
+  two-state {0, 1} chiral hexagonal Rule 30 / Rule 86 cellular automata. Across
+  five verified phases it builds bidirectional 3D vias, 3D memory latches, an
+  autonomous hexagonal ring clock, and an autonomous 88 x 88 x 3 decision-making
+  CPU with conditional branching and writable 2-bit 3D RAM, executing four
+  distinct programs on bit-for-bit identical compiled hardware. The architecture
+  is a spatially non-uniform (site-compiled) pure-2-state cellular automaton and
+  a finite 2-bit proof of concept. No physical claim is made.
