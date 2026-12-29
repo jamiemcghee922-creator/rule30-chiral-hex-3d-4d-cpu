@@ -35,7 +35,7 @@ Version 1.1.0 adds the reproducible verification code: the Phase 1–5 Python si
 
 Across five verified experimental phases, the paper establishes:
 
-- **Phase 1:** Bidirectional 3D vertical vias, a `16x` more compact 3D wire crossover (`64/64`), a multi-floor 3D full adder (`8/8`), a 4D hyper-stack 4-way crossing (`16/16`), and an exact algebraic obstruction for 5-fold pentagonal curvature defects (`32/32` frustrated).
+- **Phase 1:** Bidirectional 3D vertical vias, a `16x` more compact 3D wire crossover (`64/64`; Test 1 was produced by the sequential Phase 1 update, see the Errata), a multi-floor 3D full adder (`8/8`), a 4D hyper-stack 4-way crossing (`16/16`), and an exact algebraic obstruction for 5-fold pentagonal curvature defects (`32/32` frustrated).
 - **Phase 2:** A pure-CA width bridge and a `P = 2` Single-MAJ 3D memory latch driving a live accumulator and binary counter, with zero host-side state copying.
 - **Phase 3:** An autonomous internal pure-CA hexagonal ring clock, with host ports only on the XY perimeter (`0` interior ports).
 - **Phase 4:** An autonomous `50 x 50 x 3` programmable 2-bit Harvard Tiny CPU.
