@@ -13,7 +13,7 @@ equal-cost 12-MAJ latch that drives all 6 seams, and runs Program A for
 
   1. Rule 30/86 bulk, original latch      (the published CPU)   P_clk 540, t_first 770
   2. Rule 150 bulk,   redesigned latch                          P_clk 600, t_first 850
-  3. Identity bulk,   redesigned latch    (cells never change)  P_clk 300, t_first 425
+  3. Identity bulk,   redesigned latch    (bulk step changes no cells)  P_clk 300, t_first 425
   4. Rule 30/86 bulk, redesigned latch                          P_clk 420, t_first 595
 
 Each run uses the same sampling rule as the published runner: the first

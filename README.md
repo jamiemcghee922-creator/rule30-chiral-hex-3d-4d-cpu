@@ -31,7 +31,7 @@ python3 scripts/phase1/recheck_single_snapshot.py
 
 This repository is the **Paper 6** package. It extends [Paper 5](https://github.com/jamiemcghee922-creator/rule30-chiral-hex-universal-computing) from flat 2D combinational circuits to a self-running 3D stored-program computer, built from two-state `{0, 1}` cells and an engineered seam-junction layer on stacked hexagonal Rule 30 / Rule 86 floors (`z = 0`, `z = 1`, and a strictly untouched guard floor `z = 2`).
 
-Version 1.1.2 corrects the description of where the Phase 5 CPU computes: its logic is performed by the engineered seam-junction layer, and the Rule 30 / Rule 86 bulk is replaceable once the latch is redesigned (see the Errata in the paper). The check is `scripts/errata/bulk_swap_check.py`, and it is not part of `bash run_all.sh`.
+Version 1.1.2 corrects the description of where the Phase 5 CPU computes: its logic is performed by the engineered seam-junction layer, and, at `W = 4` with a redesigned latch that drives all 6 seams, Program A also runs with a Rule 150 bulk or with no bulk update at all, when read on each run's own clock (see the Errata in the paper). The check is `scripts/errata/bulk_swap_check.py`, and it is not part of `bash run_all.sh`.
 
 Version 1.1.0 adds the reproducible verification code: the Phase 1–5 Python simulation scripts, the 3D layout and routing engine, the published benchmark data, and a one-command verifier (`bash run_all.sh`).
 
