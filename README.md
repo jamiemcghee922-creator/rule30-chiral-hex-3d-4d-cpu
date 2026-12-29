@@ -2,8 +2,28 @@
 
 **Author:** Jamie McGhee (`jamiemcghee922-creator`), Darwin, NT, Australia  
 **Date:** 28 December 2026  
-**Status:** Public preprint (companion extension to Paper 5), v1.1.0  
+**Status:** Public preprint (companion extension to Paper 5), v1.1.1 (corrected version with errata)  
 **Physical Claims:** None. Discrete deterministic two-state cellular automata on stacked hexagonal lattices.
+
+---
+
+## Errata (v1.1.1, 29 December 2026)
+
+This version corrects the description of the Phase 1 update rule, reports a re-check of Phase 1 Test 1, fixes a version label in the paper source, and adds one note on limit cycles. The published simulation code and the published data are unchanged.
+
+1. **Model description.** The single-snapshot junction pass with zero write conflicts holds for Phases 2–5 and the layout engine, and for Phase 1 Tests 2C and 3B. The shared Phase 1 step (`step_stacked_ops`, used by Tests 1, 2A, 2B and 3A) applies the junctions one after another.
+2. **Phase 1 Test 1.** In the crossover circuit, 4 seam cells (hexes 43 and 75, ring indices 0 and 287) are each written by two junctions, a `MAJ` sink and a later vertical `XOR` via; each via circuit has 2 such cells. Along the published run, 33,428 of 81,600 steps differ from a true single-snapshot evaluation.
+3. **Re-check.** `scripts/phase1/recheck_single_snapshot.py` re-runs Test 1 with all junctions reading one snapshot. If the later writer (the via) keeps a double-written cell, Test 1 still passes (`16/16` vias, `64/64` crossover), but the via-path arrival times are 1 tick later (`142–145` instead of `141–144`; crossover wire B `533–536` instead of `532–535`). If the earlier writer (the `MAJ` sink) keeps the cell instead, Test 1 fails (`8/16` vias, `32/64` crossover). Output: `data/phase1/errata_v1.1.1/test1_single_snapshot_recheck.json`.
+4. **Unaffected results.** Phase 1 Tests 2A, 2B and 3A have no double-written cells and match the single-snapshot update on every step. The CPU results are unaffected.
+5. **Version label.** The paper source status line said v1.0.0; the released version was v1.1.0. It now reads v1.1.1.
+6. **Limit cycles.** An exact full-lattice limit cycle shows stability, not correctness. Correctness is shown by the separate comparison with the instruction-set reference.
+7. **Archive DOI.** The v1.1.0 version DOI (`10.5281/zenodo.25704675`) and the concept DOI (`10.5281/zenodo.25702957`) are unchanged. A new version DOI for v1.1.1 will be assigned by Zenodo when this version is archived: [new version DOI to be assigned by Zenodo].
+
+To run the re-check (about 5 minutes):
+
+```bash
+python3 scripts/phase1/recheck_single_snapshot.py
+```
 
 ---
 
@@ -78,6 +98,8 @@ The layout benchmark runner writes to `data/layout_engine/` by default; override
 | `literature_check_notes.md` | Literature and prior-art check notes, with the references used in the paper. |
 | `viewer/ChiralHex_Layout_Viewer.html` | Standalone offline interactive 3D layout viewer. |
 | `scripts/phase1/` … `scripts/phase5/` | Phase 1–5 simulation, CPU and figure scripts. |
+| `scripts/phase1/recheck_single_snapshot.py` | v1.1.1 errata re-check of Phase 1 Test 1 under a single-snapshot, single-writer update. |
+| `data/phase1/errata_v1.1.1/` | Output of the v1.1.1 re-check. |
 | `layout_engine/src/` | 3D layout and routing engine: CA core, netlists, router, and verifier with the built-in fault-injection tests. |
 | `layout_engine/scripts/` | Layout benchmark runner, summary figure script, and viewer builder. |
 | `data/phase1/` … `data/phase5/` | Published Phase 1–5 result data (JSON and CSV). |

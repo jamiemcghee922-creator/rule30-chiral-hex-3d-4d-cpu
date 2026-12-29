@@ -4,7 +4,8 @@ title: "Autonomous 3D/4D Stored-Program Computing and Automated Single-Writer La
 authors:
   - family-names: McGhee
     given-names: Jamie
-date-released: 2026-12-28
+date-released: 2026-12-29
+version: 1.1.1
 license: MIT
 repository-code: "https://github.com/jamiemcghee922-creator/rule30-chiral-hex-3d-4d-cpu"
 type: generic
@@ -18,3 +19,5 @@ abstract: >-
   distinct programs on bit-for-bit identical compiled hardware. The architecture
   is a spatially non-uniform (site-compiled) pure-2-state cellular automaton and
   a finite 2-bit proof of concept. No physical claim is made.
+# DOI: v1.1.0 version DOI 10.5281/zenodo.25704675; concept DOI 10.5281/zenodo.25702957.
+# The new version DOI for v1.1.1 will be assigned by Zenodo when this version is archived.

@@ -1,0 +1,991 @@
+{
+  "recheck": "Paper 6 Phase 1 Test 1 under a true single-snapshot, single-writer junction update",
+  "published_update": "sequential: background, then specialised, then via junctions, each reading the array left by earlier junctions",
+  "multi_writer_cells": {
+    "via_up": [
+      {
+        "hex": 83,
+        "cell": 0,
+        "writers": [
+          [
+            "dir",
+            "22",
+            "R",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "R",
+            "xor"
+          ]
+        ]
+      },
+      {
+        "hex": 83,
+        "cell": 287,
+        "writers": [
+          [
+            "dir",
+            "22",
+            "L",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "L",
+            "xor"
+          ]
+        ]
+      }
+    ],
+    "via_down": [
+      {
+        "hex": 19,
+        "cell": 0,
+        "writers": [
+          [
+            "dir",
+            "20",
+            "R",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "R",
+            "xor"
+          ]
+        ]
+      },
+      {
+        "hex": 19,
+        "cell": 287,
+        "writers": [
+          [
+            "dir",
+            "20",
+            "L",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "L",
+            "xor"
+          ]
+        ]
+      }
+    ],
+    "crossover": [
+      {
+        "hex": 43,
+        "cell": 0,
+        "writers": [
+          [
+            "dir",
+            "58",
+            "R",
+            "maj"
+          ],
+          [
+            "via",
+            "1",
+            "R",
+            "xor"
+          ]
+        ]
+      },
+      {
+        "hex": 43,
+        "cell": 287,
+        "writers": [
+          [
+            "dir",
+            "58",
+            "L",
+            "maj"
+          ],
+          [
+            "via",
+            "1",
+            "L",
+            "xor"
+          ]
+        ]
+      },
+      {
+        "hex": 75,
+        "cell": 0,
+        "writers": [
+          [
+            "dir",
+            "60",
+            "R",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "R",
+            "xor"
+          ]
+        ]
+      },
+      {
+        "hex": 75,
+        "cell": 287,
+        "writers": [
+          [
+            "dir",
+            "60",
+            "L",
+            "maj"
+          ],
+          [
+            "via",
+            "0",
+            "L",
+            "xor"
+          ]
+        ]
+      }
+    ]
+  },
+  "rules": {
+    "last": {
+      "via_rows": [
+        {
+          "test": "via_up",
+          "input_bit": 0,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        },
+        {
+          "test": "via_up",
+          "input_bit": 1,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": 142,
+          "arrival_tick_max": 145,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "CHAOS_p1",
+            "CHAOS_p1",
+            "CHAOS_p1",
+            "CHAOS_p1"
+          ]
+        },
+        {
+          "test": "via_down",
+          "input_bit": 0,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        },
+        {
+          "test": "via_down",
+          "input_bit": 1,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": 142,
+          "arrival_tick_max": 145,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "CHAOS_p1",
+            "CHAOS_p1",
+            "CHAOS_p1",
+            "CHAOS_p1"
+          ]
+        }
+      ],
+      "crossover_rows": [
+        {
+          "A_in": 0,
+          "B_in": 0,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": null,
+          "t_arr_A_max": null,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ]
+          ]
+        },
+        {
+          "A_in": 0,
+          "B_in": 1,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": null,
+          "t_arr_A_max": null,
+          "t_arr_B_min": 533,
+          "t_arr_B_max": 536,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ],
+            [
+              "S",
+              "CHAOS_p1"
+            ]
+          ]
+        },
+        {
+          "A_in": 1,
+          "B_in": 0,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": 191,
+          "t_arr_A_max": 194,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ]
+          ]
+        },
+        {
+          "A_in": 1,
+          "B_in": 1,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": 191,
+          "t_arr_A_max": 194,
+          "t_arr_B_min": 533,
+          "t_arr_B_max": 536,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ],
+            [
+              "CHAOS_p1",
+              "CHAOS_p1"
+            ]
+          ]
+        }
+      ],
+      "via_total_passed": "16/16",
+      "crossover_total_passed": "64/64",
+      "via_steps": 11200,
+      "via_steps_differing_from_sequential": 3582,
+      "via_steps_with_disagreeing_writers": 3540,
+      "crossover_steps": 70400,
+      "crossover_steps_differing_from_sequential": 27256,
+      "crossover_steps_with_disagreeing_writers": 28544,
+      "all_steps": 81600,
+      "all_steps_differing_from_sequential": 30838,
+      "metric_mismatches_vs_published": [
+        "via via_up in=1 arrival_tick_min: published 141 vs recheck 142",
+        "via via_up in=1 arrival_tick_max: published 144 vs recheck 145",
+        "via via_down in=1 arrival_tick_min: published 141 vs recheck 142",
+        "via via_down in=1 arrival_tick_max: published 144 vs recheck 145",
+        "crossover (0,1) t_arr_B_min: published 532 vs recheck 533",
+        "crossover (0,1) t_arr_B_max: published 535 vs recheck 536",
+        "crossover (1,1) t_arr_B_min: published 532 vs recheck 533",
+        "crossover (1,1) t_arr_B_max: published 535 vs recheck 536"
+      ],
+      "headline_metrics_identical_to_published": false
+    },
+    "first": {
+      "via_rows": [
+        {
+          "test": "via_up",
+          "input_bit": 0,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        },
+        {
+          "test": "via_up",
+          "input_bit": 1,
+          "trials_passed": 0,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        },
+        {
+          "test": "via_down",
+          "input_bit": 0,
+          "trials_passed": 4,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        },
+        {
+          "test": "via_down",
+          "input_bit": 1,
+          "trials_passed": 0,
+          "trials_total": 4,
+          "arrival_tick_min": null,
+          "arrival_tick_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            "S",
+            "S",
+            "S",
+            "S"
+          ]
+        }
+      ],
+      "crossover_rows": [
+        {
+          "A_in": 0,
+          "B_in": 0,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": null,
+          "t_arr_A_max": null,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ]
+          ]
+        },
+        {
+          "A_in": 0,
+          "B_in": 1,
+          "trials_passed": 0,
+          "trials_total": 16,
+          "t_arr_A_min": null,
+          "t_arr_A_max": null,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ],
+            [
+              "S",
+              "S"
+            ]
+          ]
+        },
+        {
+          "A_in": 1,
+          "B_in": 0,
+          "trials_passed": 16,
+          "trials_total": 16,
+          "t_arr_A_min": 191,
+          "t_arr_A_max": 194,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ]
+          ]
+        },
+        {
+          "A_in": 1,
+          "B_in": 1,
+          "trials_passed": 0,
+          "trials_total": 16,
+          "t_arr_A_min": 191,
+          "t_arr_A_max": 194,
+          "t_arr_B_min": null,
+          "t_arr_B_max": null,
+          "max_bp": 0.0,
+          "bystander_z2_leak_bits": 0,
+          "min_bulk_d3_lock": 1.0,
+          "output_classes": [
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ],
+            [
+              "CHAOS_p1",
+              "S"
+            ]
+          ]
+        }
+      ],
+      "via_total_passed": "8/16",
+      "crossover_total_passed": "32/64",
+      "via_steps": 11200,
+      "via_steps_differing_from_sequential": 3260,
+      "via_steps_with_disagreeing_writers": 3260,
+      "crossover_steps": 70400,
+      "crossover_steps_differing_from_sequential": 25456,
+      "crossover_steps_with_disagreeing_writers": 25456,
+      "all_steps": 81600,
+      "all_steps_differing_from_sequential": 28716,
+      "metric_mismatches_vs_published": [
+        "via via_up in=1 trials_passed: published 4 vs recheck 0",
+        "via via_up in=1 arrival_tick_min: published 141 vs recheck None",
+        "via via_up in=1 arrival_tick_max: published 144 vs recheck None",
+        "via via_down in=1 trials_passed: published 4 vs recheck 0",
+        "via via_down in=1 arrival_tick_min: published 141 vs recheck None",
+        "via via_down in=1 arrival_tick_max: published 144 vs recheck None",
+        "crossover (0,1) trials_passed: published 16 vs recheck 0",
+        "crossover (0,1) t_arr_B_min: published 532 vs recheck None",
+        "crossover (0,1) t_arr_B_max: published 535 vs recheck None",
+        "crossover (1,1) trials_passed: published 16 vs recheck 0",
+        "crossover (1,1) t_arr_B_min: published 532 vs recheck None",
+        "crossover (1,1) t_arr_B_max: published 535 vs recheck None"
+      ],
+      "headline_metrics_identical_to_published": false
+    }
+  },
+  "published_sequential_test1_reproduced_bit_for_bit": true,
+  "published_trajectory_comparison": {
+    "steps": 81600,
+    "steps_differing_single_snapshot_last_writer": 33428,
+    "steps_differing_single_snapshot_first_writer": 32012,
+    "steps_where_the_two_writers_disagree": 28818
+  }
+}
