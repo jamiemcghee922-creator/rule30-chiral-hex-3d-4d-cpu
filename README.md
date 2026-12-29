@@ -1,8 +1,8 @@
-# Paper 6: Autonomous 3D/4D Stored-Program Computing and Automated Single-Writer Layout in Pure 2-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata
+# Paper 6: Autonomous 3D/4D Stored-Program Computing with Engineered Seam Junctions on 2-State Chiral Hexagonal Rule 30 / Rule 86 Lattices, and Automated Single-Writer Layout
 
 **Author:** Jamie McGhee (`jamiemcghee922-creator`), Darwin, NT, Australia  
 **Date:** 28 December 2026  
-**Status:** Public preprint (companion extension to Paper 5), v1.1.1 (corrected version with errata)  
+**Status:** Public preprint (companion extension to Paper 5), v1.1.2 (corrected version with errata)  
 **Physical Claims:** None. Discrete deterministic two-state cellular automata on stacked hexagonal lattices.
 
 ---
@@ -29,7 +29,9 @@ python3 scripts/phase1/recheck_single_snapshot.py
 
 ## Overview
 
-This repository is the **Paper 6** package. It extends [Paper 5](https://github.com/jamiemcghee922-creator/rule30-chiral-hex-universal-computing) from flat 2D combinational circuits to a self-running 3D stored-program computer, built only from pure two-state `{0, 1}` Rule 30 / Rule 86 dynamics on stacked hexagonal floors (`z = 0`, `z = 1`, and a strictly untouched guard floor `z = 2`).
+This repository is the **Paper 6** package. It extends [Paper 5](https://github.com/jamiemcghee922-creator/rule30-chiral-hex-universal-computing) from flat 2D combinational circuits to a self-running 3D stored-program computer, built from two-state `{0, 1}` cells and an engineered seam-junction layer on stacked hexagonal Rule 30 / Rule 86 floors (`z = 0`, `z = 1`, and a strictly untouched guard floor `z = 2`).
+
+Version 1.1.2 corrects the description of where the Phase 5 CPU computes: its logic is performed by the engineered seam-junction layer, and the Rule 30 / Rule 86 bulk is replaceable once the latch is redesigned (see the Errata in the paper). The check is `scripts/errata/bulk_swap_check.py`, and it is not part of `bash run_all.sh`.
 
 Version 1.1.0 adds the reproducible verification code: the Phase 1–5 Python simulation scripts, the 3D layout and routing engine, the published benchmark data, and a one-command verifier (`bash run_all.sh`).
 
@@ -99,6 +101,7 @@ The layout benchmark runner writes to `data/layout_engine/` by default; override
 | `viewer/ChiralHex_Layout_Viewer.html` | Standalone offline interactive 3D layout viewer. |
 | `scripts/phase1/` … `scripts/phase5/` | Phase 1–5 simulation, CPU and figure scripts. |
 | `scripts/phase1/recheck_single_snapshot.py` | v1.1.1 errata re-check of Phase 1 Test 1 under a single-snapshot, single-writer update. |
+| `scripts/errata/bulk_swap_check.py` | v1.1.2 errata check: Program A of the Phase 5 decision CPU with the original latch and with a redesigned 6-seam latch, swapping the bulk rule (Rule 30/86, Rule 150, identity). |
 | `data/phase1/errata_v1.1.1/` | Output of the v1.1.1 re-check. |
 | `layout_engine/src/` | 3D layout and routing engine: CA core, netlists, router, and verifier with the built-in fault-injection tests. |
 | `layout_engine/scripts/` | Layout benchmark runner, summary figure script, and viewer builder. |
